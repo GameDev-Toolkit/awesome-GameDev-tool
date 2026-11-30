@@ -747,6 +747,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Obsidian](https://obsidian.md)** – Local-first Markdown knowledge base with graph view; perfect for lore bibles. `FREEMIUM`
 - **[Plottr](https://plottr.com)** – Visual timeline and plot planning for stories and branching narratives. `PAID`
 - **[Scrivener](https://www.literatureandlatte.com/scrivener/overview)** – Long-form writing environment with corkboard and snapshots. `PAID`
+- **[Story Loom](https://hannes-software.com/story-loom/)** – Cast local voices for a cutscene script and hear the dialogue before recording actors. `FREEMIUM`
 - **[World Anvil](https://www.worldanvil.com)** – Encyclopaedic worldbuilding with timelines, maps and family trees. `FREEMIUM` `WEB`
 - **[yWriter](https://www.spacejock.com/yWriter7.html)** – Free novel-writing software focused on scenes and chapters. `FREE`
 
