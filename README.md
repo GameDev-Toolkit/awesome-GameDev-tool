@@ -752,6 +752,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 10.2 Writing Assistants and Language Tools
 
 - **[DeepL](https://www.deepl.com)** – High-quality machine translation for localization drafts. `FREEMIUM` `WEB`
+- **[ImagineYourBook](https://www.imagineyourbook.com)** – AI drafts whole books (5k to 120k words) from a brief, with a series story bible for lore books and tie-in fiction. `PAID` `AI` `WEB`
 - **[LanguageTool](https://languagetool.org)** – Open-source grammar and style checker with offline options. `FREEMIUM` `WEB`
 - **[Logseq](https://logseq.com)** – Open-source outliner and personal knowledge base. `OSS` `FREE`
 - **[MarkText](https://github.com/marktext/marktext)** – Free, distraction-free Markdown editor. `OSS` `FREE`
