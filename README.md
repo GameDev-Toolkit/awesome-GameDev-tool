@@ -1440,6 +1440,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[awesome-godot](https://github.com/godotengine/awesome-godot)** – Plugins, projects and tools for Godot. `OSS` `FREE`
 - **[awesome-unity](https://github.com/RyanNielson/awesome-unity)** – Curated Unity assets, libraries and tools. `OSS` `FREE`
 - **[awesome-unreal](https://github.com/insthync/awesome-unreal)** – Unreal Engine plugins, samples and resources. `OSS` `FREE`
+- **[Game Data JSON sample](https://luzivaltic.itch.io/game-data-free-sample)** – Measured status, latency and JSON fields for five keyless game-data APIs. `FREE` `AI`
 - **[magictools](https://github.com/ellisonleao/magictools)** – The classic list of game development resources. `OSS` `FREE`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
