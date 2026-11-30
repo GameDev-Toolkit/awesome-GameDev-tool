@@ -231,6 +231,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 3.1 Pixel Art Editors
 
+- **[Arcade Image Converter](https://arcadeimageconverter.org/pixel-art-tools)** – Free browser tools for pixel art scaling, sprite sheet splitting and packing, palette extraction, and MakeCode Arcade sprite export. `FREE` `WEB`
 - **[Aseprite](https://www.aseprite.org)** – The industry favourite: layers, onion skin, tags, tilesets and a powerful CLI. `PAID` `OSS`
 - **[GrafX2](https://gitlab.com/GrafX2/grafx2)** – Free pixel-painting program inspired by Deluxe Paint. `OSS` `FREE`
 - **[GraphicsGale](https://graphicsgale.com/us/)** – Long-standing pixel and animation editor, now freeware. `FREE`
