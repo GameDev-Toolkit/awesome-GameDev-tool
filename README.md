@@ -623,6 +623,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[A Sound Effect](https://www.asoundeffect.com)** – Blog, podcast and marketplace for game sound designers. `FREE` `WEB`
 - **[Audacity](https://www.audacityteam.org)** – The default free editor for quick SFX surgery. `OSS` `FREE`
+- **[MiConvert WEM Converter](https://miconvert.com/en/wem-to-mp3)** – Converts Wwise .wem game audio to MP3, WAV, OGG or FLAC online with vgmstream. `FREEMIUM` `WEB`
 - **[FFmpeg](https://ffmpeg.org)** – Convert, trim and encode any audio or video format from the CLI. `OSS` `FREE`
 - **[Ocenaudio](https://www.ocenaudio.com)** – Fast, friendly audio editor with real-time effect previews. `FREE`
 - **[Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser)** – Visualise and analyse audio for timing and frequency issues. `OSS` `FREE`
