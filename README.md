@@ -789,6 +789,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[FigJam](https://www.figma.com/figjam/)** – Collaborative whiteboard tightly integrated with Figma. `FREEMIUM` `WEB`
 - **[HacknPlan](https://hacknplan.com)** – Project management built specifically for game development. `FREEMIUM` `WEB`
 - **[Jira](https://www.atlassian.com/software/jira)** – The heavy-duty issue tracker many studios standardise on. `FREEMIUM`
+- **[Kanbanq](https://www.kanbanq.app)** – Kanban board for game dev teams with cycles, pinned design docs, and 3D model and audio previews on cards. `FREEMIUM` `WEB` `AI`
 - **[Linear](https://linear.app)** – Fast, opinionated issue tracking with great keyboard support. `FREEMIUM` `WEB`
 - **[Machinations](https://machinations.io)** – Visual simulation of economies, loops and progression before you code them. `FREEMIUM` `WEB`
 - **[Mermaid](https://mermaid.js.org)** – Diagrams as code, embeddable in Markdown and docs. `OSS` `FREE`
