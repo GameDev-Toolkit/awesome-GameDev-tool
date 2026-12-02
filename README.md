@@ -493,7 +493,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 6.2 3D Level Design and CSG
 
 - **[Godot CSG](https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html)** – Built-in CSG nodes for rapid blockouts in Godot. `OSS` `FREE`
-- **[Gunkata](https://github.com/mikecerisano/gunkata)** – AI-assisted custom level builder and mod kit for Pistol Whip. `OSS` `AI`
+- **[Gunkata](https://github.com/GunkataMod/gunkata)** – AI-assisted custom level builder and mod kit for Pistol Whip. `OSS` `AI`
 - **[NetRadiant](https://netradiant.gitlab.io)** – Community fork of GtkRadiant for Quake and id Tech maps. `OSS` `FREE`
 - **[ProBuilder](https://unity.com/features/probuilder)** – In-editor level prototyping and UV editing for Unity. `FREE`
 - **[RealtimeCSG](https://github.com/LogicalError/realtime-CSG-for-unity)** – Free constructive solid geometry modelling inside Unity. `OSS` `FREE`
