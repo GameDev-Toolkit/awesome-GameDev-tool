@@ -574,6 +574,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[LabChirp](https://www.labchirp.com)** – Windows tool for designing layered retro sound effects. `FREE`
 - **[rFXGen](https://github.com/raysan5/rfxgen)** – Small cross-platform SFX generator by the raylib author. `OSS` `FREE`
 - **[sfxr](http://www.drpetter.se/project_sfxr.html)** – The original by DrPetter that started the whole genre. `FREE`
+- **[SoundFXGen](https://soundfxgen.com/)** – Generates short footsteps, UI clicks and ambience from text for personal, non-commercial game prototyping. `FREEMIUM` `AI` `WEB`
 
 ### 7.4 Free Sound and Music Libraries
 
