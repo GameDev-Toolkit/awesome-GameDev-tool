@@ -278,6 +278,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 3.4 Sprite Animation and Skeletal Tools
 
 - **[Adobe Animate](https://www.adobe.com/products/animate.html)** – Flash successor for interactive 2D animation and games. `PAID`
+- **[Animate4Me](https://animate4me.com)** – Turns a text prompt or an image into a ready Spine 4.2 animation for game symbols, objects and characters. `PAID` `WEB` `AI`
 - **[Cartoon Animator](https://www.reallusion.com/cartoon-animator/)** – Quick 2D character animation with motion libraries. `PAID`
 - **[Creature](https://creature.kestrelmoon.com)** – Animation tool with procedural and mesh-based deformation. `PAID`
 - **[DragonBones](https://dragonbones.github.io)** – Free 2D skeletal animation with an editor and open runtimes. `OSS` `FREE`
