@@ -925,6 +925,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 13.4 Dialogue, NPCs and Coding Assistants
 
+- **[AI Game Makers](https://aigamemakers.com)** – Turns a one-line prompt into a playable Roblox game and exports a .rbxlx file in about 35 minutes. `FREEMIUM` `AI` `WEB`
 - **[Charisma.ai](https://charisma.ai)** – Authoring tools for AI characters in games. `FREEMIUM` `AI`
 - **[Convai](https://convai.com)** – Conversational NPC platform with Unity/Unreal plugins. `FREEMIUM` `AI`
 - **[Inworld AI](https://inworld.ai)** – Character engine for AI-driven NPCs with goals and memory. `FREEMIUM` `AI`
