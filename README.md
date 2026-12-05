@@ -139,6 +139,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[PlayCanvas](https://playcanvas.com)** – Cloud 3D editor plus runtime, ideal for teams collaborating in a browser. `FREEMIUM` `WEB`
 - **[react-three-fiber](https://github.com/pmndrs/react-three-fiber)** – React renderer for Three.js; great for UI-heavy 3D games. `OSS` `FREE` `WEB`
 - **[Three.js](https://threejs.org)** – The de-facto WebGL/WebGPU 3D library; thousands of examples to learn from. `OSS` `FREE` `WEB`
+- **[ThreeNative](https://threenative.com)** – Three.js and TypeScript game framework for AI coding agents, with MCP servers and playtests. `OSS` `FREE` `WEB`
 
 ### 1.3 Text, Interactive Fiction and Visual Novels
 
