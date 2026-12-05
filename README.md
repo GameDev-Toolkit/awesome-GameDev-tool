@@ -907,6 +907,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Kaedim](https://www.kaedim3d.com)** – AI-assisted 3D asset production with human-in-the-loop QA. `PAID` `AI` `WEB`
 - **[Luma AI](https://lumalabs.ai)** – NeRF and Gaussian splat capture for reference and assets. `FREEMIUM` `AI`
 - **[Meshy](https://www.meshy.ai)** – Text and image to 3D model with game-ready exports. `FREEMIUM` `AI` `WEB`
+- **[Mint](https://mint.gg)** – Generate and revise static 3D models from text or reference images, with GLB download. `FREEMIUM` `AI` `WEB`
 - **[Polycam](https://poly.cam)** – Photogrammetry and Gaussian splats from phone captures. `FREEMIUM` `AI`
 - **[Rodin](https://hyper3d.ai)** – High-fidelity 3D generation from images and prompts. `FREEMIUM` `AI` `WEB`
 - **[Sloyd](https://www.sloyd.ai)** – Parametric AI 3D generation tuned for real-time assets. `FREEMIUM` `AI` `WEB`
