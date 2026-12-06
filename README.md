@@ -932,6 +932,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[AI Game Makers](https://aigamemakers.com)** – Turns a one-line prompt into a playable Roblox game and exports a .rbxlx file in about 35 minutes. `FREEMIUM` `AI` `WEB`
 - **[Charisma.ai](https://charisma.ai)** – Authoring tools for AI characters in games. `FREEMIUM` `AI`
 - **[Convai](https://convai.com)** – Conversational NPC platform with Unity/Unreal plugins. `FREEMIUM` `AI`
+- **[Free LLM API Hub](https://freellmapihub.com)** – Dated list of LLM APIs with a free tier or trial credits, and whether each needs a card. `FREE` `WEB`
 - **[Inworld AI](https://inworld.ai)** – Character engine for AI-driven NPCs with goals and memory. `FREEMIUM` `AI`
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** – Efficient C/C++ inference for LLMs on any hardware. `OSS` `FREE` `AI`
 - **[LM Studio](https://lmstudio.ai)** – Desktop app for running local models with a chat UI. `FREE` `AI`
