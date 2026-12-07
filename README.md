@@ -295,6 +295,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 3.5 Sprite Sheets and Texture Atlases
 
+- **[FrameSprite](https://www.framesprite.com/)** – Browser sprite sheet slicer, packer, tilemap builder, and AI 2D sprite sheet generator. `FREEMIUM` `WEB` `AI`
 - **[Free Texture Packer](https://free-tex-packer.com)** – Free, open-source atlas packer with a web app and CLI. `OSS` `FREE` `WEB`
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
