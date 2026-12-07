@@ -296,6 +296,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 3.5 Sprite Sheets and Texture Atlases
 
 - **[Free Texture Packer](https://free-tex-packer.com)** – Free, open-source atlas packer with a web app and CLI. `OSS` `FREE` `WEB`
+- **[Image Splitter Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/)** – Browser tool that cuts a regular sprite sheet into transparent PNG frames by tile size, offset and spacing. `FREE` `WEB`
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
