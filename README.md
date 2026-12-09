@@ -896,6 +896,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Layer AI](https://www.layer.ai)** – Style-consistent asset generation for live games. `FREEMIUM` `AI` `WEB`
 - **[Leonardo AI](https://leonardo.ai)** – Game-art oriented generator with model training and asset presets. `FREEMIUM` `AI` `WEB`
 - **[Midjourney](https://www.midjourney.com)** – Highly aesthetic concept art generator for mood and exploration. `PAID` `AI` `WEB`
+- **[Nano Banana 3](https://nanobanana-3ai.com/)** – Free browser text-to-image tool for generating 1K assets, editing details, and downloading transparent PNGs. `FREE` `AI` `WEB`
 - **[Photoroom](https://www.photoroom.com)** – Fast background removal and mockup generation. `FREEMIUM` `AI` `WEB`
 - **[RBXGFX](https://rbxgfx.com)** – AI generator for 1920x1080 Roblox game thumbnails and 512x512 icons producing 5 distinct compositions per prompt, plus free browser spec and cropping utilities. `FREEMIUM` `AI` `WEB`
 - **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** – Practical image restoration and upscaling models. `OSS` `FREE` `AI`
