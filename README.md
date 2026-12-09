@@ -334,6 +334,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[KTX-Software](https://github.com/KhronosGroup/KTX-Software)** – Khronos tools and library for KTX2 texture containers. `OSS` `FREE`
 - **[libvips](https://www.libvips.org)** – Very fast demand-driven image processing library. `OSS` `FREE`
 - **[oxipng](https://github.com/shssoichiro/oxipng)** – Fast, multithreaded lossless PNG optimiser for CI pipelines. `OSS` `FREE`
+- **[Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/)** – Convert WebP images to PNG in the browser without uploading them. `FREE` `WEB`
 - **[pngquant](https://pngquant.org)** – Lossy PNG compressor that keeps alpha; huge wins on sprite sheets. `OSS` `FREE`
 - **[sharp](https://sharp.pixelplumbing.com)** – Node.js image processing built on libvips; great for asset pipelines. `OSS` `FREE`
 - **[Squoosh](https://squoosh.app)** – Google's browser-based image compressor with side-by-side preview. `OSS` `FREE` `WEB`
