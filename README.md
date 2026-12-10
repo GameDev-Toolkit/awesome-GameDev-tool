@@ -723,6 +723,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cavalry](https://cavalry.scenegroup.co)** – Procedural motion-design tool with a free tier. `FREEMIUM`
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** – Free professional editor plus Fusion compositing and Fairlight audio. `FREEMIUM`
 - **[Epidemic Sound](https://www.epidemicsound.com)** – Subscription music and SFX cleared for monetised trailers. `PAID`
+- **[Formatide Motion Sequence to PNG](https://formatide.com/motion-sequence-to-png)** – Combine selected video frames into one PNG to review motion in playtest footage. Runs in the browser. `FREE` `WEB`
 - **[Jitter](https://www.jitter.video)** – Simple, fast motion design in the browser. `FREEMIUM` `WEB`
 - **[Kdenlive](https://kdenlive.org)** – Mature open-source video editor for Linux, Windows and macOS. `OSS` `FREE`
 - **[Motion Canvas](https://motioncanvas.io)** – Programmatic animations in TypeScript for technical explainers. `OSS` `FREE`
