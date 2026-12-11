@@ -620,6 +620,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ElevenLabs](https://elevenlabs.io)** – High-quality AI voice generation with cloning and multilingual output. `FREEMIUM` `AI`
 - **[iZotope RX](https://www.izotope.com/en/products/rx.html)** – The standard for audio repair and dialogue cleanup. `PAID`
 - **[Kits.ai](https://www.kits.ai)** – Voice models and conversion for music and character work. `FREEMIUM` `AI`
+- **[NPC Voice Kit for Godot](https://zxiikyo.itch.io/npc-voice-kit-for-godot)** – Renders dialogue CSVs to synthetic WAVs for Godot prototypes, with a free demo. `PAID` `AI`
 - **[Piper TTS](https://github.com/rhasspy/piper)** – Fast, offline neural text-to-speech that runs on modest hardware. `OSS` `FREE` `AI`
 - **[Respeecher](https://www.respeecher.com)** – Voice conversion used in film and games to match performances. `PAID` `AI`
 - **[RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI)** – Popular open-source voice conversion interface. `OSS` `FREE` `AI`
