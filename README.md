@@ -290,6 +290,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Rive](https://rive.app)** – Interactive, state-machine-driven vector animation for games and apps. `FREEMIUM` `WEB`
 - **[Spine](https://esotericsoftware.com)** – The standard 2D skeletal animation tool, with runtimes for every engine. `PAID`
 - **[Spriter](https://brashmonkey.com)** – Affordable cutout animation tool with a gentle learning curve. `PAID`
+- **[SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/)** – 2D animation tool with bones, meshes, particles and runtimes for many engines. `FREEMIUM`
 - **[Synfig Studio](https://www.synfig.org)** – Vector-based 2D animation with a tweening workflow. `OSS` `FREE`
 - **[Toon Boom Harmony](https://www.toonboom.com/products/harmony)** – Studio-grade 2D animation pipeline. `PAID`
 
