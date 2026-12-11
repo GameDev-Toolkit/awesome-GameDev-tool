@@ -510,6 +510,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[Gaea](https://www.quadspinner.com)** – Node-based terrain generation with beautiful erosion simulation. `PAID`
 - **[Gaia](https://www.procedural-worlds.com)** – Unity terrain, biome and stamping toolkit. `PAID`
+- **[LRD Living World Bundle](https://lost-rabbit-digital.itch.io/lrd-living-world-bundle)** – Streamed open-world terrain and wildlife for Godot 4, with 11 biomes and 54 animal species. `PAID`
 - **[MapMagic](https://gitlab.com/denispahunov/mapmagic)** – Node-based infinite terrain generation for Unity. `PAID`
 - **[Terragen](https://planetside.co.uk)** – Photoreal terrain and atmospherics for cinematics and backdrops. `PAID`
 - **[Voxel Plugin](https://voxelplugin.com)** – Voxel terrain and destruction for Unreal Engine. `FREEMIUM`
@@ -945,6 +946,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Inworld AI](https://inworld.ai)** – Character engine for AI-driven NPCs with goals and memory. `FREEMIUM` `AI`
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** – Efficient C/C++ inference for LLMs on any hardware. `OSS` `FREE` `AI`
 - **[LM Studio](https://lmstudio.ai)** – Desktop app for running local models with a chat UI. `FREE` `AI`
+- **[LRD NPC Bundle](https://lost-rabbit-digital.itch.io/lrd-npc-bundle)** – NPC navigation and action AI for Godot 4, with 50+ actions and 21 demo scenes. `PAID`
 - **[NVIDIA ACE](https://developer.nvidia.com/ace)** – Suite for AI-driven avatars, speech and animation. `FREEMIUM` `AI`
 - **[Ollama](https://ollama.com)** – Run open LLMs locally with a single command. `OSS` `FREE` `AI`
 - **[OpenRouter](https://openrouter.ai)** – One API for dozens of hosted models. `FREEMIUM` `AI` `WEB`
@@ -1294,7 +1296,9 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Insomnia](https://insomnia.rest)** – Clean REST/GraphQL client for testing services. `FREEMIUM`
 - **[jq](https://jqlang.github.io/jq/)** – Slice, filter and transform JSON from the shell. `OSS` `FREE`
 - **[JSON Crack](https://jsoncrack.com)** – Visualise JSON as an interactive graph. `OSS` `FREE` `WEB`
+- **[Manage User Data](https://github.com/Lost-Rabbit-Digital/lrd_user_data)** – Godot editor dock to browse and selectively delete `user://` save and log files. `OSS` `FREE`
 - **[Postman](https://www.postman.com)** – API testing and documentation for your game backend. `FREEMIUM`
+- **[Rabbit Developer Console](https://github.com/Lost-Rabbit-Digital/lrd_developer_console)** – In-game developer console for Godot 4 with autocomplete, aliases and a live watch overlay. `OSS` `FREE`
 - **[regex101](https://regex101.com)** – Build and debug regular expressions with explanations. `FREE` `WEB`
 - **[RegExr](https://regexr.com)** – Friendly regex tester with a large community library. `FREE` `WEB`
 - **[ripgrep](https://github.com/BurntSushi/ripgrep)** – Extremely fast recursive search across huge codebases. `OSS` `FREE`
@@ -1321,6 +1325,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[NVIDIA PhysX](https://github.com/NVIDIA-Omniverse/PhysX)** – Production-proven 3D physics, now open source. `OSS` `FREE`
 - **[Open Dynamics Engine](https://www.ode.org)** – Veteran open-source rigid body dynamics library. `OSS` `FREE`
 - **[PathFinding.js](https://qiao.github.io/PathFinding.js/visual/)** – Visual playground for grid pathfinding algorithms. `OSS` `FREE` `WEB`
+- **[PixelRope](https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics)** – Pixel-perfect 2D Verlet rope physics addon for Godot 4, pure GDScript. `OSS` `FREE`
 - **[Planck.js](https://piqnt.com/planck.js/)** – JavaScript port of Box2D for browser games. `OSS` `FREE` `WEB`
 - **[Rapier](https://rapier.rs)** – Fast Rust physics engine with JS and Python bindings. `OSS` `FREE`
 - **[Recast Navigation](https://github.com/recastnavigation/recastnavigation)** – The industry-standard navmesh generation and pathfinding. `OSS` `FREE`
