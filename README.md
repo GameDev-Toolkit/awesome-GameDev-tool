@@ -1426,6 +1426,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[MDN Games](https://developer.mozilla.org/en-US/docs/Games)** – Solid grounding in browser game development. `FREE` `WEB`
 - **[MIT OpenCourseWare](https://ocw.mit.edu)** – Free MIT course materials, including graphics and algorithms. `FREE` `WEB`
 - **[Physically Based Rendering](https://pbr-book.org)** – Free online edition of the classic rendering textbook. `FREE` `WEB`
+- **[PlayDrop Sliding Ice Puzzle](https://www.playdrop.ai/create/learn/build-a-sliding-ice-puzzle)** – Build a sliding puzzle and test its shortest route and a move sequence that traps the player. `FREE` `WEB`
 - **[Ray Tracing in One Weekend](https://raytracing.github.io)** – Build a path tracer from scratch in a weekend. `FREE` `WEB`
 - **[Real-Time Rendering](https://www.realtimerendering.com)** – The reference for modern real-time graphics. `PAID`
 - **[Red Blob Games](https://www.redblobgames.com)** – Interactive articles on pathfinding, hex grids and procedural maps. `FREE` `WEB`
