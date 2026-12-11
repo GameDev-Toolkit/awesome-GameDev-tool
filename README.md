@@ -933,6 +933,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 13.4 Dialogue, NPCs and Coding Assistants
 
 - **[AI Game Makers](https://aigamemakers.com)** – Turns a one-line prompt into a playable Roblox game and exports a .rbxlx file in about 35 minutes. `FREEMIUM` `AI` `WEB`
+- **[CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design)** – Agensi agent skills for prototyping NPC relationships and branching encounters with simulation and validation. `PAID` `AI`
 - **[Charisma.ai](https://charisma.ai)** – Authoring tools for AI characters in games. `FREEMIUM` `AI`
 - **[Convai](https://convai.com)** – Conversational NPC platform with Unity/Unreal plugins. `FREEMIUM` `AI`
 - **[Free LLM API Hub](https://freellmapihub.com)** – Dated list of LLM APIs with a free tier or trial credits, and whether each needs a card. `FREE` `WEB`
