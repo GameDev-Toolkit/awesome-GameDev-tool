@@ -1372,6 +1372,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Crowdin](https://crowdin.com)** – Collaborative translation platform with game-engine integrations. `FREEMIUM`
 - **[Godot Internationalization](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html)** – Built-in translation keys, CSV import and RTL support. `OSS` `FREE`
 - **[I2 Localization](https://inter-illusion.com/assets/I2LocalizationManual/I2LocalizationManual.html)** – Battle-tested localization system for Unity with Google Sheets sync. `PAID`
+- **[Localization Release Check for Godot](https://stojanovication.itch.io/localization-release-check-for-godot)** – Browser-based QA tool for checking registered translations, CSV placeholders and export exclusions in Godot projects. `FREEMIUM` `WEB`
 - **[Lokalise](https://lokalise.com)** – Translation management with automation and QA checks. `PAID`
 - **[POEditor](https://poeditor.com)** – Simple, affordable string management with an API. `FREEMIUM`
 - **[Ren'Py Translation](https://www.renpy.org/doc/html/translation.html)** – Built-in tooling for translating visual novels. `OSS` `FREE`
