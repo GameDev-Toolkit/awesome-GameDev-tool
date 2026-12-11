@@ -1116,6 +1116,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Indie MEGABOOTH](https://indiemegabooth.com)** – Collective booth presence at major conventions. `PAID` `WEB`
 - **[Indiely](https://getindiely.com/)** – Steam page analyzer, capsule artwork tools, and launch checklist for indie developers. `FREE` `WEB`
 - **[Keymailer](https://www.keymailer.co)** – Distribute keys to verified content creators. `FREEMIUM` `WEB`
+- **[Level Ad Studio](https://level-ad-studio.anasm87.chatgpt.site)** – Builds playable HTML ads from tile-puzzle boards for Unity Ads and AppLovin. `PAID` `WEB`
 - **[Ora Playables](https://lyp1314.github.io/playable-ads-portfolio/)** – Three HTML5 playable ad templates (~25 KB). Pay USDT on BNB Chain and get a file with your store link already wired in. `PAID` `WEB`
 - **[presskit()](https://dopresskit.com)** – Free, proven structure for a press kit that journalists actually use. `FREE` `WEB`
 - **[Steam Next Fest](https://store.steampowered.com/sale/nextfest)** – Valve's demo festival; the biggest wishlist driver for indies. `FREE` `WEB`
