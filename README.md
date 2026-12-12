@@ -1296,7 +1296,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Insomnia](https://insomnia.rest)** – Clean REST/GraphQL client for testing services. `FREEMIUM`
 - **[jq](https://jqlang.github.io/jq/)** – Slice, filter and transform JSON from the shell. `OSS` `FREE`
 - **[JSON Crack](https://jsoncrack.com)** – Visualise JSON as an interactive graph. `OSS` `FREE` `WEB`
-- **[Manage User Data](https://github.com/Lost-Rabbit-Digital/lrd_user_data)** – Godot editor dock to browse and selectively delete `user://` save and log files. `OSS` `FREE`
+- **[Manage User Data](https://github.com/Lost-Rabbit-Digital/lrd_user_data)** – Godot editor plugin: a toolbar button opens a dialog to browse and selectively delete `user://` save and log files. `OSS` `FREE`
 - **[Postman](https://www.postman.com)** – API testing and documentation for your game backend. `FREEMIUM`
 - **[Rabbit Developer Console](https://github.com/Lost-Rabbit-Digital/lrd_developer_console)** – In-game developer console for Godot 4 with autocomplete, aliases and a live watch overlay. `OSS` `FREE`
 - **[regex101](https://regex101.com)** – Build and debug regular expressions with explanations. `FREE` `WEB`
