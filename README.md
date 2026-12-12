@@ -239,6 +239,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Gridwright](https://gridwright.dev/)** – 41 browser tools for tilesets, autotiles, sprite sheets, palettes, maps and bitmap fonts, plus 148 asset packs. `PAID` `WEB`
 - **[Hexels](https://marmoset.co/hexels/)** – Grid-based vector art tool for isometric and hexagonal pixel styles. `PAID`
 - **[LibreSprite](https://libresprite.github.io)** – Free fork of the last open-source Aseprite, actively maintained. `OSS` `FREE`
+- **[MotifSmith](https://motifsmith.com/pixel-art-dithering-tool)** – Browser-local pixel art editor, Bayer/Atkinson ditherer and lossless integer/Scale2x sprite upscaler. `FREE` `WEB`
 - **[Piskel](https://www.piskelapp.com)** – Dead-simple browser pixel editor and sprite animator. `OSS` `FREE` `WEB`
 - **[Pixel Composer](https://github.com/Ttanasart-pt/Pixel-Composer)** – Node-based procedural tool for generating and animating pixel art. `OSS` `FREE`
 - **[PixelArtHive](https://pixelarthive.com/)** – Convert images to pixel art on a controlled grid and scale sprites without blur; processing stays in the browser. `FREE` `WEB`
