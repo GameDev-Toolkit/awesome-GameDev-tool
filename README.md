@@ -287,6 +287,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Moho](https://moho.lostmarble.com)** – 2D rigging and animation suite with powerful bone and physics tools. `PAID`
 - **[OpenToonz](https://opentoonz.github.io)** – Professional 2D animation suite used by Studio Ghibli. `OSS` `FREE`
 - **[Pencil2D](https://www.pencil2d.org)** – Simple hand-drawn animation for frame-by-frame work. `OSS` `FREE`
+- **[PerchPins](https://perchpins.mythic-emu-4290.chatgpt.site/en)** – Adds pose-specific attachment points to Godot 4's AnimatedSprite2D so props follow flips and frame reordering. `FREEMIUM`
 - **[Rive](https://rive.app)** – Interactive, state-machine-driven vector animation for games and apps. `FREEMIUM` `WEB`
 - **[Spine](https://esotericsoftware.com)** – The standard 2D skeletal animation tool, with runtimes for every engine. `PAID`
 - **[Spriter](https://brashmonkey.com)** – Affordable cutout animation tool with a gentle learning curve. `PAID`
