@@ -657,6 +657,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 8.1 General Game Asset Libraries
 
 - **[CraftPix](https://craftpix.net)** – Professionally produced 2D game assets, many of them free. `FREEMIUM` `WEB`
+- **[CSAF Core Systems Asset Factory](https://csassetfactory.com/)** – Studio catalogue of tilesets, sprite packs, SFX, music, UI kits and PSX low poly 3D packs, with free samplers. `FREEMIUM` `AI`
 - **[Fab](https://fab.com)** – Epic's unified marketplace for Unreal, Unity and UEFN assets. `FREEMIUM` `WEB`
 - **[GameArt2D](https://www.gameart2d.com)** – Cheap and free 2D art packs: tilesets, sprites and backgrounds. `FREEMIUM`
 - **[GameDev Market](https://www.gamedevmarket.net)** – Marketplace for 2D, 3D, audio and GUI assets. `PAID` `WEB`
