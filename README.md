@@ -530,6 +530,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Dungeondraft](https://dungeondraft.net)** – Battle-map creation for tabletop games with auto-walls and lighting. `PAID`
 - **[Flowscape](https://www.flowscape.se)** – Quickly block out and render stylised 3D landscapes. `PAID`
 - **[Inkarnate](https://inkarnate.com)** – Browser fantasy map builder with a large asset library. `FREEMIUM` `WEB`
+- **[VTTSmith](https://vttsmith.com/)** – Browser virtual tabletop token maker with 85 transparent borders, animated WebM status auras, Foundry ZIP packs, and 300 DPI printable standees. `FREEMIUM` `WEB`
 - **[Watabou's Procgen Mansion](https://watabou.itch.io/procgen-mansion)** – Generate detailed mansion floor plans for RPGs. `FREE` `WEB`
 - **[Wonderdraft](https://www.wonderdraft.net)** – Beautiful fantasy map making with brushes and coast generation. `PAID`
 
