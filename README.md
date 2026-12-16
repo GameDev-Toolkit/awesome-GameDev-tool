@@ -443,6 +443,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[glTF Validator](https://github.com/KhronosGroup/glTF-Validator)** – Catch malformed glTF assets before they hit your engine. `OSS` `FREE`
 - **[glTF Viewer](https://gltf-viewer.donmccurdy.com)** – Drag-and-drop PBR preview for glTF files. `FREE` `WEB`
 - **[Instant Meshes](https://github.com/wjakob/instant-meshes)** – Fast automatic retopology for scanned or sculpted meshes. `OSS` `FREE`
+- **[Kit glTF Extension Checker](https://kit.chcbz.net/tools/gltf-required-extension-receiver-check/)** – Compare required glTF extensions with the list supported by your target engine before importing a model. `OSS` `WEB`
 - **[MeshLab](https://www.meshlab.net)** – Open-source mesh processing: cleaning, remeshing, simplification. `OSS` `FREE`
 - **[meshoptimizer](https://github.com/zeux/meshoptimizer)** – Mesh simplification, vertex-cache optimisation and the `gltfpack` compression CLI. `OSS` `FREE`
 - **[obj2gltf](https://github.com/CesiumGS/obj2gltf)** – Convert OBJ models to glTF/GLB from the command line. `OSS` `FREE`
