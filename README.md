@@ -1153,6 +1153,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[AWS Device Farm](https://aws.amazon.com/device-farm/)** – Cloud device farm for mobile and web app testing. `PAID`
 - **[BrowserStack](https://www.browserstack.com)** – Cross-browser and device testing for web games. `PAID`
 - **[Firebase Test Lab](https://firebase.google.com/docs/test-lab)** – Run your build on real devices in Google's data centres. `FREEMIUM`
+- **[fivem-fxmanifest-lint](https://github.com/rpScripts/fivem-fxmanifest-lint)** – Dependency-free Python CLI that validates FiveM fxmanifest.lua files as text, for server developers and CI. `OSS` `FREE`
 - **[GameBench](https://www.gamebench.net)** – Measure FPS, battery and stability on real devices. `FREEMIUM`
 - **[GameDriver](https://gamedriver.io)** – Automated functional testing for Unity and Unreal. `PAID`
 - **[Godot Sync Check](https://github.com/Aktenfein/godot-sync-check)** – Find the first tick and state fields that diverge between Godot multiplayer peers. `OSS`
