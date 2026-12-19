@@ -1134,6 +1134,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Level Ad Studio](https://level-ad-studio.anasm87.chatgpt.site)** – Builds playable HTML ads from tile-puzzle boards for Unity Ads and AppLovin. `PAID` `WEB`
 - **[Ora Playables](https://lyp1314.github.io/playable-ads-portfolio/)** – Three HTML5 playable ad templates (~25 KB). Pay USDT on BNB Chain and get a file with your store link already wired in. `PAID` `WEB`
 - **[presskit()](https://dopresskit.com)** – Free, proven structure for a press kit that journalists actually use. `FREE` `WEB`
+- **[Steam Korea Launch Price Check](https://agents.reseorch-ai.com/steam-korea-price)** – Compare Korean won list prices and see which stay below a target after a launch discount. `FREE` `WEB`
 - **[Steam Next Fest](https://store.steampowered.com/sale/nextfest)** – Valve's demo festival; the biggest wishlist driver for indies. `FREE` `WEB`
 - **[Steam Page Auditor](https://steampageaudit.com)** – Free Steam store page audit; paid reports add percentile vs 846 pages, wishlist estimate range, and competitors. `FREEMIUM` `WEB`
 - **[WHETHER](https://www.whether.games/)** – Get feedback on your game pitch deck and find publishers that fit your game. `FREEMIUM` `WEB`
