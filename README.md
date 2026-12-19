@@ -972,6 +972,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Magic Hour](https://magichour.ai)** – Browser-based AI video, image, and animation platform with text-to-video, image-to-video, and lip sync. `FREEMIUM` `AI` `WEB`
 - **[Pika](https://pika.art)** – Short AI video generation with playful effects. `FREEMIUM` `AI` `WEB`
 - **[Runway](https://runwayml.com)** – Video generation and editing tools for concept and previs. `FREEMIUM` `AI` `WEB`
+- **[SpokesX](https://www.spokesx.com)** – Browser workspace for AI spokesperson and prompt-based trailer or promo videos with brand spaces. `PAID` `AI` `WEB`
 - **[Wonder Studio](https://wonderdynamics.com)** – Automatically animate CG characters from live footage. `PAID` `AI` `WEB`
 
 ### 13.6 Procedural Generation
