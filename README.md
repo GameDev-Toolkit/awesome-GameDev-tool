@@ -479,6 +479,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Godot GPUParticles](https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html)** – Built-in GPU particle system with a visual process material editor. `OSS` `FREE`
 - **[Niagara](https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-visual-effects-system-in-unreal-engine)** – Unreal's node-based VFX system for particles and simulations. `FREE`
 - **[Notch](https://www.notch.one)** – Real-time motion graphics and VFX for live and interactive content. `PAID`
+- **[OpenVFX](https://openvfx.ai/)** – Customisable explosions, spell effects and weather for JavaScript and TypeScript games on Canvas and WebGL. `OSS`
 - **[Particle Designer](https://www.71squared.com/particledesigner)** – macOS particle editor with plist and sprite-sheet export. `PAID`
 - **[PixelFx Studio](https://pixelfx.io)** – Browser studio for 245 MIT pixel art VFX sprite sheets, 274 CC0 retro SFX and 108 WebGL2 shaders. `FREE` `WEB`
 - **[PopcornFX](https://www.popcornfx.com)** – High-performance particle middleware used in AAA productions. `FREEMIUM`
