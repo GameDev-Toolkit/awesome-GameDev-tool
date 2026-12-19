@@ -930,6 +930,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 13.2 3D and Skybox Generation
 
 - **[Blockade Labs Skybox](https://www.blockadelabs.com)** – Generate 360° skyboxes and HDRIs from a prompt. `FREEMIUM` `AI` `WEB`
+- **[Huragok](https://github.com/jorgoose/huragok)** – Compare 3D game props from multiple paid APIs side by side and reduce GLB triangle counts and texture sizes. `OSS` `AI`
 - **[Kaedim](https://www.kaedim3d.com)** – AI-assisted 3D asset production with human-in-the-loop QA. `PAID` `AI` `WEB`
 - **[Luma AI](https://lumalabs.ai)** – NeRF and Gaussian splat capture for reference and assets. `FREEMIUM` `AI`
 - **[Meshy](https://www.meshy.ai)** – Text and image to 3D model with game-ready exports. `FREEMIUM` `AI` `WEB`
