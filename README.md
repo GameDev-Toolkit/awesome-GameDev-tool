@@ -969,6 +969,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[EbSynth](https://ebsynth.com)** – Transfer a painted frame across a video for stylised animation. `FREEMIUM` `AI`
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** – Text/image-to-video with strong motion quality. `FREEMIUM` `AI` `WEB`
+- **[Magic Hour](https://magichour.ai)** – Browser-based AI video, image, and animation platform with text-to-video, image-to-video, and lip sync. `FREEMIUM` `AI` `WEB`
 - **[Pika](https://pika.art)** – Short AI video generation with playful effects. `FREEMIUM` `AI` `WEB`
 - **[Runway](https://runwayml.com)** – Video generation and editing tools for concept and previs. `FREEMIUM` `AI` `WEB`
 - **[Wonder Studio](https://wonderdynamics.com)** – Automatically animate CG characters from live footage. `PAID` `AI` `WEB`
