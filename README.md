@@ -347,6 +347,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[SVGO](https://github.com/svg/svgo)** – Node-based SVG optimiser for build pipelines. `OSS` `FREE`
 - **[SVGOMG](https://jakearchibald.github.io/svgomg/)** – Friendly web UI on top of SVGO with live preview. `OSS` `FREE` `WEB`
 - **[TinyPNG](https://tinypng.com)** – Web service for shrinking PNG and JPEG files with smart quantisation. `FREEMIUM` `WEB`
+- **[UMD SVG to PNG Converter](https://umd.designoasisco.com/tools/svg-to-png)** – Convert SVG files to PNG in the browser, with files processed locally and no uploads or accounts. `FREE` `WEB`
 
 ### 3.8 Fonts and Typography
 
