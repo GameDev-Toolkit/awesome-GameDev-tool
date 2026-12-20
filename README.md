@@ -505,6 +505,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Dungeon Scrawl](https://www.dungeonscrawl.com)** – Fast browser tool for drawing dungeon maps and exporting images. `FREE` `WEB`
 - **[LDtk](https://ldtk.io)** – Modern, friendly level editor with auto-layers, entities and a JSON format. `OSS` `FREE`
 - **[OGMO Editor 3](https://ogmo-editor-3.github.io)** – Lightweight, highly customisable level editor with custom entity exports. `OSS` `FREE`
+- **[PixelCoreFX](https://pixelcorefx.com)** – Browser-based 2D pixel level composer with layered parallax and real-time deferred WebGL2 normal-map lighting for Godot 4, Unity URP 2D, and Tiled. `FREE` `WEB`
 - **[Tiled](https://www.mapeditor.org)** – The universal tilemap editor; exports to every engine imaginable. `OSS` `FREE`
 
 ### 6.2 3D Level Design and CSG
