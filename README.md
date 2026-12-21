@@ -425,6 +425,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Character Creator](https://www.reallusion.com/character-creator/)** – Full character creation pipeline with rigging and blendshapes. `PAID`
 - **[Daz Studio](https://www.daz3d.com)** – Free character posing and rendering studio with a paid asset store. `FREEMIUM`
 - **[DeepMotion](https://www.deepmotion.com)** – AI motion capture and body tracking from video. `FREEMIUM`
+- **[Humagen](https://papanov.dev/humagen/)** – Procedural generator of clothed, rigged humanoid characters for Unity 6, in the editor or at runtime. `OSS`
 - **[MakeHuman](http://www.makehumancommunity.org)** – Open-source parametric human character generator. `OSS` `FREE`
 - **[MB-Lab](https://github.com/animate1978/MB-Lab)** – Blender add-on for creating realistic human characters. `OSS` `FREE`
 - **[MetaHuman](https://metahuman.unrealengine.com)** – Unreal's free high-fidelity digital human creator. `FREE`
