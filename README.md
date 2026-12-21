@@ -505,6 +505,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Dungeon Scrawl](https://www.dungeonscrawl.com)** – Fast browser tool for drawing dungeon maps and exporting images. `FREE` `WEB`
 - **[LDtk](https://ldtk.io)** – Modern, friendly level editor with auto-layers, entities and a JSON format. `OSS` `FREE`
 - **[OGMO Editor 3](https://ogmo-editor-3.github.io)** – Lightweight, highly customisable level editor with custom entity exports. `OSS` `FREE`
+- **[Tile Loom](https://ashbornlabs.itch.io/tile-loom-47-tile-blob-autotile-generator)** – Offline browser tool that builds 47-tile blob autotiles and exports PNG and lookup JSON. `PAID` `WEB`
 - **[Tiled](https://www.mapeditor.org)** – The universal tilemap editor; exports to every engine imaginable. `OSS` `FREE`
 
 ### 6.2 3D Level Design and CSG
