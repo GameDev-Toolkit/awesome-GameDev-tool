@@ -965,7 +965,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[NVIDIA ACE](https://developer.nvidia.com/ace)** – Suite for AI-driven avatars, speech and animation. `FREEMIUM` `AI`
 - **[Ollama](https://ollama.com)** – Run open LLMs locally with a single command. `OSS` `FREE` `AI`
 - **[OpenRouter](https://openrouter.ai)** – One API for dozens of hosted models. `FREEMIUM` `AI` `WEB`
-- **[OpenWorld](https://open-world.gg/shared/0cf0e229)** – Play a 3D browser game and remix a copy by describing changes to its rules. `OSS` `AI` `WEB`
+- **[OpenWorld](https://open-world.gg/)** – Play a [3D browser game](https://open-world.gg/shared/0cf0e229) and remix a copy by describing changes to its rules. `OSS` `AI` `WEB`
 - **[ThreeNative Studio](https://threenative.com/studio/)** – Chat with an AI agent to build a 3D Three.js game with live preview, then export the TypeScript. `AI` `WEB`
 - **[Unity Muse](https://unity.com/products/muse)** – AI assistant and asset generation inside Unity. `PAID` `AI`
 - **[Unity Sentis](https://unity.com/products/sentis)** – Run neural networks inside Unity at runtime. `FREE` `AI`
