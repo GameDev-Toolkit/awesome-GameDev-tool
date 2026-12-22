@@ -1411,6 +1411,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[POEditor](https://poeditor.com)** – Simple, affordable string management with an API. `FREEMIUM`
 - **[Ren'Py Translation](https://www.renpy.org/doc/html/translation.html)** – Built-in tooling for translating visual novels. `OSS` `FREE`
 - **[Smartling](https://www.smartling.com)** – Enterprise translation management with visual context. `PAID`
+- **[StringDelta](https://stringdelta-review.velvetyflare32.chatgpt.site/)** – Compares game CSV and TSV files by key to flag stale translations, missing placeholders and stat changes. `FREEMIUM` `WEB`
 - **[Transifex](https://www.transifex.com)** – Localization platform with continuous delivery workflows. `FREEMIUM`
 - **[Unity Localization](https://docs.unity3d.com/Packages/com.unity.localization@latest)** – Official Unity package for localized strings, assets and smart formatting. `FREE`
 - **[Weblate](https://weblate.org)** – Open-source translation platform with tight Git integration. `OSS` `FREE`
