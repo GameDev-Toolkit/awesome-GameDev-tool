@@ -310,6 +310,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** – The reference sprite-atlas tool with exporters for every engine. `PAID`
+- **[VfxSmith Sprite Sheet Tools](https://vfxsmith.com/tools/)** – Six client-side browser utilities for slicing sprite sheets, converting GIFs, testing loop seams, nearest-neighbor resizing and generating emission masks. `FREE` `WEB`
 
 ### 3.6 Palettes, Colour and Contrast
 
