@@ -1132,6 +1132,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 16.2 Marketing, PR and Launch
 
+- **[Arcade Jetty](https://arcade-jetty.netlify.app/)** – Helps browser game developers compare publisher rules and export a pitch sheet. `FREE` `WEB`
 - **[Canva](https://www.canva.com)** – Fast capsule art variants, banners and social posts. `FREEMIUM` `WEB`
 - **[Day of the Devs](https://www.dayofthedevs.com)** – Curated showcase with global visibility. `FREE` `WEB`
 - **[How To Market A Game](https://howtomarketagame.com)** – Chris Zukowski's blog; the single best free resource on Steam marketing. `FREE` `WEB`
