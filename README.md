@@ -829,6 +829,8 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Board Game Arena](https://boardgamearena.com)** – Huge platform of officially licensed digital board games. `FREEMIUM` `WEB`
 - **[BoardGameGeek Game Design](https://boardgamegeek.com/forums/board/41/game-design)** – The best free feedback forum for tabletop design. `FREE` `WEB`
 - **[Component Studio](https://component.studio)** – Data-driven card and component design for prototypes. `PAID` `WEB`
+- **[DeckSlab](https://github.com/minh27ten/deckslab)** – Offline single-file HTML tabletop card workbench with POD bleed presets, inline icons, 3D foil preview and 300 DPI PNG export. `OSS` `WEB`
+- **[FoldSlab](https://github.com/minh27ten/foldslab)** – Offline single-file HTML TTRPG zine and trifold pamphlet workbench with live 3D fold preview, roll tables and 300 DPI export. `OSS` `WEB`
 - **[Game Piece Studio](https://gamepiece.studio)** – Browser tool for designing tabletop cards and boards from spreadsheet data and exporting printable sheets. `FREEMIUM` `WEB`
 - **[NanDECK](https://nandeck.com)** – Script-driven card and component generator. `FREE`
 - **[PlayingCards.io](https://playingcards.io)** – Customisable card tables for remote playtests. `FREEMIUM` `WEB`
