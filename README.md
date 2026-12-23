@@ -1340,6 +1340,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Bullet Physics](https://github.com/bulletphysics/bullet3)** – 3D collision, rigid bodies and soft bodies used in games and film. `OSS` `FREE`
 - **[cannon-es](https://github.com/pmndrs/cannon-es)** – 3D physics for Three.js and other web engines. `OSS` `FREE` `WEB`
 - **[Chipmunk2D](https://github.com/slembcke/Chipmunk2D)** – Fast, lightweight 2D physics with a clean C API. `OSS` `FREE`
+- **[EV-LOONG Engine Core](https://github.com/OakcoderX/evloong-engine-core)** – JavaScript preview components for racing-game suspension, braking lookahead and wet-track effects. `OSS`
 - **[Havok](https://www.havok.com)** – AAA physics and destruction middleware. `PAID`
 - **[Jolt Physics](https://github.com/jrouwe/JoltPhysics)** – Modern, multithreaded 3D physics engine (Horizon Forbidden West). `OSS` `FREE`
 - **[Matter.js](https://brm.io/matter-js/)** – 2D physics for the web with a great demo page. `OSS` `FREE` `WEB`
