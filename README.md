@@ -308,6 +308,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
+- **[SpriteSheetGen](https://spritesheetgen.com/)** – AI 2D sprite sheet generator with transparent PNG, JSON, and Godot export, plus free browser GIF/video sprite sheet converters and an MCP server. `FREEMIUM` `WEB` `AI`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** – The reference sprite-atlas tool with exporters for every engine. `PAID`
 
