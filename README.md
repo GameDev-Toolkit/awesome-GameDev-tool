@@ -776,6 +776,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Notion](https://www.notion.so)** – Flexible docs, databases and roadmaps in one workspace. `FREEMIUM` `WEB`
 - **[Obsidian](https://obsidian.md)** – Local-first Markdown knowledge base with graph view; perfect for lore bibles. `FREEMIUM`
 - **[Plottr](https://plottr.com)** – Visual timeline and plot planning for stories and branching narratives. `PAID`
+- **[Quarry](https://thestoryshack.com/writer/story-planning/)** – Plan parallel storylines and track character arcs on a shared timeline. `FREEMIUM` `WEB`
 - **[Scrivener](https://www.literatureandlatte.com/scrivener/overview)** – Long-form writing environment with corkboard and snapshots. `PAID`
 - **[Story Loom](https://hannes-software.com/story-loom/)** – Cast local voices for a cutscene script and hear the dialogue before recording actors. `FREEMIUM`
 - **[World Anvil](https://www.worldanvil.com)** – Encyclopaedic worldbuilding with timelines, maps and family trees. `FREEMIUM` `WEB`
