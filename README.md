@@ -989,6 +989,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 13.5 Video and Animation AI
 
+- **[ClipReap](https://freeaiclipper.com/twitch-clip-maker)** – Browser AI clipper turning gameplay VODs and streams into captioned 9:16 shorts with HUD-safe facecam-split layouts. `FREEMIUM` `AI` `WEB`
 - **[EbSynth](https://ebsynth.com)** – Transfer a painted frame across a video for stylised animation. `FREEMIUM` `AI`
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** – Text/image-to-video with strong motion quality. `FREEMIUM` `AI` `WEB`
 - **[Magic Hour](https://magichour.ai)** – Browser-based AI video, image, and animation platform with text-to-video, image-to-video, and lip sync. `FREEMIUM` `AI` `WEB`
