@@ -607,6 +607,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Mixkit](https://mixkit.co/free-sound-effects/)** – Free SFX and music clips for games and video. `FREE` `WEB`
 - **[No Kings Music](https://nokingsmusic.com/)** – Royalty-free cues for game trailers and cutscenes, with 40 free tracks requiring an account and credit. `FREEMIUM` `WEB`
 - **[Pixabay Sound Effects](https://pixabay.com/sound-effects/)** – Free SFX and music under a permissive license. `FREE` `WEB`
+- **[QuietStack UI Button Sounds Sampler](https://quietstacklabs.gumroad.com/l/free-ui-sounds-sampler)** – Six tap and success sounds in brass, porcelain and wood, as WAV, OGG and MP3; $0+. `FREE`
 - **[Sonniss GDC Game Audio Bundle](https://sonniss.com/gameaudiogdc)** – Gigabytes of royalty-free professional SFX released every GDC. `FREE`
 - **[SoundBible](https://soundbible.com)** – Simple collection of free, categorised sound effects. `FREE` `WEB`
 - **[ZapSplat](https://www.zapsplat.com)** – Large free SFX and music library with clear licensing tiers. `FREEMIUM` `WEB`
