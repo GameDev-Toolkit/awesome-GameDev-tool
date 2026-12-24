@@ -303,7 +303,6 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 3.5 Sprite Sheets and Texture Atlases
 
 - **[FrameSprite](https://www.framesprite.com/)** – Browser sprite sheet slicer, packer, tilemap builder, and AI 2D sprite sheet generator. `FREEMIUM` `WEB` `AI`
-- **[Free Texture Packer](https://free-tex-packer.com)** – Free, open-source atlas packer with a web app and CLI. `OSS` `FREE` `WEB`
 - **[Image Splitter Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/)** – Browser tool that cuts a regular sprite sheet into transparent PNG frames by tile size, offset and spacing. `FREE` `WEB`
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
@@ -1659,6 +1658,8 @@ python3 scripts/check_links.py --fail-on-blocked   # stricter CI behaviour
 Results are grouped as **broken** (404, 410, DNS failure, bad TLS certificate), **blocked** (the site is alive but refuses bots) and **unverified** (no answer twice — usually a slow host or a network blip). Every failure is re-checked before it is reported, so one sleepy server can't turn the badge red.
 
 The script needs **Python 3.9+** and nothing else — no dependencies to install. Links that are alive but unverifiable by robots are skipped via rules in [`.linksignore`](.linksignore), where every exception must include a short reason.
+
+Every link that is not a clean `200 OK` — bot walls, links that flap between runs, redirects to a different brand, plain `http://` entries — is documented, with the reason it was kept, in [`Test/LINK_AUDIT.md`](Test/LINK_AUDIT.md).
 
 ## License
 
