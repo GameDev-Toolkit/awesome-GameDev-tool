@@ -158,6 +158,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Quest](https://textadventures.co.uk/quest)** – Free text-adventure creator with a visual editor and web player. `FREEMIUM` `WEB`
 - **[Ren'Py](https://www.renpy.org)** – The most popular visual-novel engine, with Python scripting under the hood. `OSS` `FREE`
 - **[Twine](https://twinery.org)** – Open-source tool for branching, hypertext-driven stories; runs in your browser. `OSS` `FREE` `WEB`
+- **[Velorimi](https://velorimi.com)** – Browser-based multi-character AI roleplay and interactive anime story theater with comic strip panels, editable memory, and one-click card import. `FREEMIUM` `WEB`
 - **[Yarn Spinner](https://yarnspinner.dev)** – Dialogue system for Unity (and C#) with a friendly writer-facing syntax. `OSS` `FREE`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
@@ -285,6 +286,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cartoon Animator](https://www.reallusion.com/cartoon-animator/)** – Quick 2D character animation with motion libraries. `PAID`
 - **[Creature](https://creature.kestrelmoon.com)** – Animation tool with procedural and mesh-based deformation. `PAID`
 - **[DragonBones](https://dragonbones.github.io)** – Free 2D skeletal animation with an editor and open runtimes. `OSS` `FREE`
+- **[GameShipKit 2D Character Rigging](https://gameshipkit.com/tools/character-rigging/)** – Browser tool that rigs one character image with bones and exports animated sprite sheets. `FREEMIUM` `WEB`
 - **[Live2D Cubism](https://www.live2d.com/en/cubism/)** – Layered 2D character animation used in visual novels and VTuber rigs. `FREEMIUM`
 - **[LoopWeave](https://loopweave.wisedove512.chatgpt.site/)** – Animates scrolling PNG layers at integer pixel speeds and exports looped sprite sheets. `FREE` `WEB`
 - **[Moho](https://moho.lostmarble.com)** – 2D rigging and animation suite with powerful bone and physics tools. `PAID`
@@ -305,11 +307,14 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Image Splitter Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/)** – Browser tool that cuts a regular sprite sheet into transparent PNG frames by tile size, offset and spacing. `FREE` `WEB`
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
+- **[LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet)** – Trim PNGs, balance icon sizes on a grid and export the atlas with JSON coordinates in the browser. `FREE` `WEB`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
+- **[SpriteJuice Lab](https://merx-studio.itch.io/spritejuice-lab)** – Combines procedural 2D sprite juice animations with automatic Normal, Specular and AO map generation and live relighting; free browser demo with a one-time paid offline Pro edition. `FREEMIUM` `WEB`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** – The reference sprite-atlas tool with exporters for every engine. `PAID`
+- **[VfxSmith Sprite Sheet Tools](https://vfxsmith.com/tools/)** – Six client-side browser utilities for slicing sprite sheets, converting GIFs, testing loop seams, nearest-neighbor resizing and generating emission masks. `FREE` `WEB`
 
 ### 3.6 Palettes, Colour and Contrast
 
@@ -425,6 +430,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Character Creator](https://www.reallusion.com/character-creator/)** – Full character creation pipeline with rigging and blendshapes. `PAID`
 - **[Daz Studio](https://www.daz3d.com)** – Free character posing and rendering studio with a paid asset store. `FREEMIUM`
 - **[DeepMotion](https://www.deepmotion.com)** – AI motion capture and body tracking from video. `FREEMIUM`
+- **[Humagen](https://papanov.dev/humagen/)** – Procedural generator of clothed, rigged humanoid characters for Unity 6, in the editor or at runtime. `OSS`
 - **[MakeHuman](http://www.makehumancommunity.org)** – Open-source parametric human character generator. `OSS` `FREE`
 - **[MB-Lab](https://github.com/animate1978/MB-Lab)** – Blender add-on for creating realistic human characters. `OSS` `FREE`
 - **[MetaHuman](https://metahuman.unrealengine.com)** – Unreal's free high-fidelity digital human creator. `FREE`
@@ -505,6 +511,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Dungeon Scrawl](https://www.dungeonscrawl.com)** – Fast browser tool for drawing dungeon maps and exporting images. `FREE` `WEB`
 - **[LDtk](https://ldtk.io)** – Modern, friendly level editor with auto-layers, entities and a JSON format. `OSS` `FREE`
 - **[OGMO Editor 3](https://ogmo-editor-3.github.io)** – Lightweight, highly customisable level editor with custom entity exports. `OSS` `FREE`
+- **[PixelCoreFX](https://pixelcorefx.com)** – Browser-based 2D pixel level composer with layered parallax and real-time deferred WebGL2 normal-map lighting for Godot 4, Unity URP 2D, and Tiled. `FREE` `WEB`
 - **[Tiled](https://www.mapeditor.org)** – The universal tilemap editor; exports to every engine imaginable. `OSS` `FREE`
 
 ### 6.2 3D Level Design and CSG
@@ -569,6 +576,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 7.2 Chiptune, Trackers and Retro Sound
 
 - **[BeepBox](https://www.beepbox.co)** – Browser chiptune sketcher with instant sharing links. `OSS` `FREE` `WEB`
+- **[BITBOY by BLOK Audio](https://blokaudio.com/plugins#plugin-bitboy)** – AU and VST3 bitcrusher for adding crunch and tape-style pitch wobble to game music in a DAW. `PAID`
 - **[Bosca Ceoil](https://boscaceoil.net)** – Wonderfully simple loop maker by Terry Cavanagh. `OSS` `FREE`
 - **[DefleMask](https://www.deflemask.com)** – Multi-chip tracker with exports for real retro hardware. `FREEMIUM`
 - **[FamiTracker](http://famitracker.com)** – Classic NES/Famicom music tracker. `FREE`
@@ -635,6 +643,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Bark](https://github.com/suno-ai/bark)** – Open generative audio model for speech, music and effects. `OSS` `FREE` `AI`
 - **[Coqui TTS](https://github.com/coqui-ai/TTS)** – Open-source text-to-speech and voice-cloning toolkit. `OSS` `FREE` `AI`
 - **[ElevenLabs](https://elevenlabs.io)** – High-quality AI voice generation with cloning and multilingual output. `FREEMIUM` `AI`
+- **[FireVoice](https://github.com/fabwaseem/firevoice)** – Local desktop app for character voice lines, voice cloning, dialogue and sound effects. `OSS` `FREE` `AI`
 - **[iZotope RX](https://www.izotope.com/en/products/rx.html)** – The standard for audio repair and dialogue cleanup. `PAID`
 - **[Kits.ai](https://www.kits.ai)** – Voice models and conversion for music and character work. `FREEMIUM` `AI`
 - **[NPC Voice Kit for Godot](https://zxiikyo.itch.io/npc-voice-kit-for-godot)** – Renders dialogue CSVs to synthetic WAVs for Godot prototypes, with a free demo. `PAID` `AI`
@@ -653,6 +662,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[SoX](https://sox.sourceforge.net)** – Command-line audio Swiss army knife for batch conversion and effects. `OSS` `FREE`
 - **[Spek](https://www.spek.cc)** – Quick spectrogram viewer to check your audio quality. `OSS` `FREE`
 - **[TwistedWave](https://twistedwave.com)** – Fast Mac/browser editor for bulk audio processing. `FREEMIUM`
+- **[WAV Stem Check](https://github.com/digit500/wav-stem-check)** – Compares WAV loop lengths and restart times across 2–16 stems in a local browser or Node.js. `OSS`
 - **[Wavosaur](https://www.wavosaur.com)** – Tiny free Windows audio editor with VST support. `FREE`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
@@ -681,6 +691,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Blend Swap](https://blendswap.com)** – Community library of Blender scenes and models. `FREE` `WEB`
 - **[CGTrader](https://www.cgtrader.com)** – Marketplace with a solid free section for game-ready models. `FREEMIUM` `WEB`
 - **[Free3D](https://free3d.com)** – Free 3D models across many formats and categories. `FREEMIUM` `WEB`
+- **[Horrd](https://horrd.com/models/)** – Compare CC0 props by dimensions and triangle count before downloading GLB models or Blender sources. `FREE` `WEB`
 - **[Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets)** – Reference models for testing renderers and importers. `OSS` `FREE`
 - **[Poly Haven](https://polyhaven.com)** – CC0 HDRIs, textures and models of outstanding quality. `FREE` `WEB`
 - **[Poly Pizza](https://poly.pizza)** – Search thousands of free low-poly models with direct engine exports. `FREE` `WEB`
@@ -773,6 +784,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Notion](https://www.notion.so)** – Flexible docs, databases and roadmaps in one workspace. `FREEMIUM` `WEB`
 - **[Obsidian](https://obsidian.md)** – Local-first Markdown knowledge base with graph view; perfect for lore bibles. `FREEMIUM`
 - **[Plottr](https://plottr.com)** – Visual timeline and plot planning for stories and branching narratives. `PAID`
+- **[Quarry](https://thestoryshack.com/writer/story-planning/)** – Plan parallel storylines and track character arcs on a shared timeline. `FREEMIUM` `WEB`
 - **[Scrivener](https://www.literatureandlatte.com/scrivener/overview)** – Long-form writing environment with corkboard and snapshots. `PAID`
 - **[Story Loom](https://hannes-software.com/story-loom/)** – Cast local voices for a cutscene script and hear the dialogue before recording actors. `FREEMIUM`
 - **[World Anvil](https://www.worldanvil.com)** – Encyclopaedic worldbuilding with timelines, maps and family trees. `FREEMIUM` `WEB`
@@ -830,6 +842,8 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Board Game Arena](https://boardgamearena.com)** – Huge platform of officially licensed digital board games. `FREEMIUM` `WEB`
 - **[BoardGameGeek Game Design](https://boardgamegeek.com/forums/board/41/game-design)** – The best free feedback forum for tabletop design. `FREE` `WEB`
 - **[Component Studio](https://component.studio)** – Data-driven card and component design for prototypes. `PAID` `WEB`
+- **[DeckSlab](https://github.com/minh27ten/deckslab)** – Offline single-file HTML tabletop card workbench with POD bleed presets, inline icons, 3D foil preview and 300 DPI PNG export. `OSS` `WEB`
+- **[FoldSlab](https://github.com/minh27ten/foldslab)** – Offline single-file HTML TTRPG zine and trifold pamphlet workbench with live 3D fold preview, roll tables and 300 DPI export. `OSS` `WEB`
 - **[Game Piece Studio](https://gamepiece.studio)** – Browser tool for designing tabletop cards and boards from spreadsheet data and exporting printable sheets. `FREEMIUM` `WEB`
 - **[NanDECK](https://nandeck.com)** – Script-driven card and component generator. `FREE`
 - **[PlayingCards.io](https://playingcards.io)** – Customisable card tables for remote playtests. `FREEMIUM` `WEB`
@@ -931,12 +945,14 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 13.2 3D and Skybox Generation
 
 - **[Blockade Labs Skybox](https://www.blockadelabs.com)** – Generate 360° skyboxes and HDRIs from a prompt. `FREEMIUM` `AI` `WEB`
+- **[Huragok](https://github.com/jorgoose/huragok)** – Compare 3D game props from multiple paid APIs side by side and reduce GLB triangle counts and texture sizes. `OSS` `AI`
 - **[Kaedim](https://www.kaedim3d.com)** – AI-assisted 3D asset production with human-in-the-loop QA. `PAID` `AI` `WEB`
 - **[Luma AI](https://lumalabs.ai)** – NeRF and Gaussian splat capture for reference and assets. `FREEMIUM` `AI`
 - **[Meshy](https://www.meshy.ai)** – Text and image to 3D model with game-ready exports. `FREEMIUM` `AI` `WEB`
 - **[Mint](https://mint.gg)** – Generate and revise static 3D models from text or reference images, with GLB download. `FREEMIUM` `AI` `WEB`
 - **[Polycam](https://poly.cam)** – Photogrammetry and Gaussian splats from phone captures. `FREEMIUM` `AI`
 - **[Rodin](https://hyper3d.ai)** – High-fidelity 3D generation from images and prompts. `FREEMIUM` `AI` `WEB`
+- **[Seele AI](https://www.seeles.ai/3d-generator)** – Create a 3D prop or character from a prompt or reference image and adjust its polygon budget. `FREEMIUM` `AI` `WEB`
 - **[Sloyd](https://www.sloyd.ai)** – Parametric AI 3D generation tuned for real-time assets. `FREEMIUM` `AI` `WEB`
 - **[Tripo](https://www.tripo3d.ai)** – Fast text/image-to-3D with rigging options. `FREEMIUM` `AI` `WEB`
 
@@ -966,6 +982,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[NVIDIA ACE](https://developer.nvidia.com/ace)** – Suite for AI-driven avatars, speech and animation. `FREEMIUM` `AI`
 - **[Ollama](https://ollama.com)** – Run open LLMs locally with a single command. `OSS` `FREE` `AI`
 - **[OpenRouter](https://openrouter.ai)** – One API for dozens of hosted models. `FREEMIUM` `AI` `WEB`
+- **[OpenWorld](https://open-world.gg/)** – Play a [3D browser game](https://open-world.gg/shared/0cf0e229) and remix a copy by describing changes to its rules. `OSS` `AI` `WEB`
 - **[ThreeNative Studio](https://threenative.com/studio/)** – Chat with an AI agent to build a 3D Three.js game with live preview, then export the TypeScript. `AI` `WEB`
 - **[Unity Muse](https://unity.com/products/muse)** – AI assistant and asset generation inside Unity. `PAID` `AI`
 - **[Unity Sentis](https://unity.com/products/sentis)** – Run neural networks inside Unity at runtime. `FREE` `AI`
@@ -978,6 +995,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Pika](https://pika.art)** – Short AI video generation with playful effects. `FREEMIUM` `AI` `WEB`
 - **[Runway](https://runwayml.com)** – Video generation and editing tools for concept and previs. `FREEMIUM` `AI` `WEB`
 - **[SpokesX](https://www.spokesx.com)** – Browser workspace for AI spokesperson and prompt-based trailer or promo videos with brand spaces. `PAID` `AI` `WEB`
+- **[Veselo AI](https://veselo.ai)** – Multimodal AI studio and API for generating game trailers, cutscenes, concept art, voiceovers, and music across 205 models, plus 83 free online media tools. `FREEMIUM` `AI` `WEB`
 - **[Wonder Studio](https://wonderdynamics.com)** – Automatically animate CG characters from live footage. `PAID` `AI` `WEB`
 
 ### 13.6 Procedural Generation
@@ -1040,6 +1058,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Amazon GameLift](https://aws.amazon.com/gamelift/)** – Managed dedicated server fleets with autoscaling and matchmaking. `PAID`
 - **[Edgegap](https://edgegap.com)** – Instant global server orchestration with per-minute billing. `FREEMIUM`
 - **[Hathora](https://hathora.dev)** – Managed container hosting focused on multiplayer games. `FREEMIUM`
+- **[PepeHost](https://pepehost.eu/en/)** – Minecraft server hosting in Germany and Poland on a Pterodactyl panel, handy for testing plugins and mods, with a 7-day free test server. `PAID`
 - **[Pragma](https://www.pragma.gg)** – Backend platform for live-service games. `FREEMIUM`
 - **[Rivet](https://rivet.gg)** – Open-source platform for dedicated game servers at scale. `OSS` `FREE`
 
@@ -1133,6 +1152,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 16.2 Marketing, PR and Launch
 
+- **[Arcade Jetty](https://arcade-jetty.netlify.app/)** – Helps browser game developers compare publisher rules and export a pitch sheet. `FREE` `WEB`
 - **[Canva](https://www.canva.com)** – Fast capsule art variants, banners and social posts. `FREEMIUM` `WEB`
 - **[Day of the Devs](https://www.dayofthedevs.com)** – Curated showcase with global visibility. `FREE` `WEB`
 - **[How To Market A Game](https://howtomarketagame.com)** – Chris Zukowski's blog; the single best free resource on Steam marketing. `FREE` `WEB`
@@ -1165,6 +1185,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[BrowserStack](https://www.browserstack.com)** – Cross-browser and device testing for web games. `PAID`
 - **[Firebase Test Lab](https://firebase.google.com/docs/test-lab)** – Run your build on real devices in Google's data centres. `FREEMIUM`
 - **[fivem-fxmanifest-lint](https://github.com/rpScripts/fivem-fxmanifest-lint)** – Dependency-free Python CLI that validates FiveM fxmanifest.lua files as text, for server developers and CI. `OSS` `FREE`
+- **[Game Bug Finder](https://gameshipkit.com/tools/game-bug-finder/)** – Bot that plays a web game build in the browser and reports crashes, freezes, missing files and FPS drops. `FREEMIUM` `WEB`
 - **[GameBench](https://www.gamebench.net)** – Measure FPS, battery and stability on real devices. `FREEMIUM`
 - **[GameDriver](https://gamedriver.io)** – Automated functional testing for Unity and Unreal. `PAID`
 - **[Godot Sync Check](https://github.com/Aktenfein/godot-sync-check)** – Find the first tick and state fields that diverge between Godot multiplayer peers. `OSS`
@@ -1196,6 +1217,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cppcheck](https://cppcheck.sourceforge.io)** – Static analysis for C and C++ with low false-positive rates. `OSS` `FREE`
 - **[Godot Profiler](https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html)** – Script, physics and rendering performance breakdown. `OSS` `FREE`
 - **[Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler.html)** – Deep CPU and threading analysis. `FREEMIUM`
+- **[LeanFPS](https://leanfps.com/)** – Checks frame times and 1% lows across repeated playtests on Windows without an overlay. `OSS` `FREEMIUM`
 - **[Optick](https://github.com/bombomby/optick)** – Lightweight C++ profiling with an in-game overlay. `OSS` `FREE`
 - **[Perfetto](https://perfetto.dev)** – System tracing for Android, Linux and Chrome. `OSS` `FREE`
 - **[PVS-Studio](https://pvs-studio.com)** – Commercial static analyser with strong game-code detection. `FREEMIUM`
@@ -1412,6 +1434,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[POEditor](https://poeditor.com)** – Simple, affordable string management with an API. `FREEMIUM`
 - **[Ren'Py Translation](https://www.renpy.org/doc/html/translation.html)** – Built-in tooling for translating visual novels. `OSS` `FREE`
 - **[Smartling](https://www.smartling.com)** – Enterprise translation management with visual context. `PAID`
+- **[StringDelta](https://stringdelta-review.velvetyflare32.chatgpt.site/)** – Compares game CSV and TSV files by key to flag stale translations, missing placeholders and stat changes. `FREEMIUM` `WEB`
 - **[Transifex](https://www.transifex.com)** – Localization platform with continuous delivery workflows. `FREEMIUM`
 - **[Unity Localization](https://docs.unity3d.com/Packages/com.unity.localization@latest)** – Official Unity package for localized strings, assets and smart formatting. `FREE`
 - **[Weblate](https://weblate.org)** – Open-source translation platform with tight Git integration. `OSS` `FREE`
