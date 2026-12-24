@@ -688,6 +688,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Blend Swap](https://blendswap.com)** – Community library of Blender scenes and models. `FREE` `WEB`
 - **[CGTrader](https://www.cgtrader.com)** – Marketplace with a solid free section for game-ready models. `FREEMIUM` `WEB`
 - **[Free3D](https://free3d.com)** – Free 3D models across many formats and categories. `FREEMIUM` `WEB`
+- **[Horrd](https://horrd.com/models/)** – Compare CC0 props by dimensions and triangle count before downloading GLB models or Blender sources. `FREE` `WEB`
 - **[Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets)** – Reference models for testing renderers and importers. `OSS` `FREE`
 - **[Poly Haven](https://polyhaven.com)** – CC0 HDRIs, textures and models of outstanding quality. `FREE` `WEB`
 - **[Poly Pizza](https://poly.pizza)** – Search thousands of free low-poly models with direct engine exports. `FREE` `WEB`
