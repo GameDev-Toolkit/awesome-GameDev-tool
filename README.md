@@ -639,6 +639,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Bark](https://github.com/suno-ai/bark)** – Open generative audio model for speech, music and effects. `OSS` `FREE` `AI`
 - **[Coqui TTS](https://github.com/coqui-ai/TTS)** – Open-source text-to-speech and voice-cloning toolkit. `OSS` `FREE` `AI`
 - **[ElevenLabs](https://elevenlabs.io)** – High-quality AI voice generation with cloning and multilingual output. `FREEMIUM` `AI`
+- **[FireVoice](https://github.com/fabwaseem/firevoice)** – Local desktop app for character voice lines, voice cloning, dialogue and sound effects. `OSS` `FREE` `AI`
 - **[iZotope RX](https://www.izotope.com/en/products/rx.html)** – The standard for audio repair and dialogue cleanup. `PAID`
 - **[Kits.ai](https://www.kits.ai)** – Voice models and conversion for music and character work. `FREEMIUM` `AI`
 - **[NPC Voice Kit for Godot](https://zxiikyo.itch.io/npc-voice-kit-for-godot)** – Renders dialogue CSVs to synthetic WAVs for Godot prototypes, with a free demo. `PAID` `AI`
