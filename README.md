@@ -926,7 +926,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ComfyUI](https://www.comfy.org)** – Node-based Stable Diffusion interface with total control over the pipeline. `OSS` `FREE` `AI`
 - **[Fooocus](https://github.com/lllyasviel/Fooocus)** – Simplified, prompt-focused local generator that just works. `OSS` `FREE` `AI`
 - **[Hugging Face](https://huggingface.co)** – Open models, datasets and demos for every modality. `FREEMIUM` `AI` `WEB`
-- **[InvokeAI](https://invoke-ai.github.io/InvokeAI/)** – Polished local generation studio with a canvas and layers. `OSS` `FREE` `AI`
+- **[InvokeAI](https://invoke.ai/)** – Polished local generation studio with a canvas and layers. `OSS` `FREE` `AI`
 - **[Krea](https://www.krea.ai)** – Real-time AI canvas and upscaling for rapid ideation. `FREEMIUM` `AI` `WEB`
 - **[Layer AI](https://www.layer.ai)** – Style-consistent asset generation for live games. `FREEMIUM` `AI` `WEB`
 - **[Leonardo AI](https://leonardo.ai)** – Game-art oriented generator with model training and asset presets. `FREEMIUM` `AI` `WEB`
@@ -1171,7 +1171,6 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[WHETHER](https://www.whether.games/)** – Get feedback on your game pitch deck and find publishers that fit your game. `FREEMIUM` `WEB`
 - **[WHETHER Steam Revenue Calculator](https://www.whether.games/tools/steam-revenue-calculator)** – Estimate how many copies your game needs to sell to break even, with or without a publisher. `FREE` `WEB`
 - **[Wholesome Games](https://www.wholesomegames.com)** – Showcase and community for cozy, wholesome titles. `FREE` `WEB`
-- **[Woovit](https://woovit.com)** – Connect with streamers and YouTubers for coverage. `FREEMIUM` `WEB`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
 
