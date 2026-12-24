@@ -1256,6 +1256,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 18.4 Packaging and Store Delivery
 
 - **[butler](https://itchio.itch.io/butler)** – Command-line uploader for itch.io with delta patching. `OSS` `FREE`
+- **[Demosnack Browser Build Check](https://demosnack.com/browser-build-check)** – Client-side ZIP inspector for Unity WebGL and Godot 4 HTML5 builds that flags Brotli and COOP/COEP issues before upload. `FREE` `WEB`
 - **[electron-builder](https://www.electron.build)** – Package Electron games and tools for every desktop OS. `OSS` `FREE`
 - **[Electron](https://www.electronjs.org)** – Chromium-based desktop shell used by many web games. `OSS` `FREE`
 - **[Facepunch.Steamworks](https://github.com/Facepunch/Facepunch.Steamworks)** – Modern, well-maintained C# Steamworks wrapper. `OSS` `FREE`
@@ -1522,6 +1523,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 23.2 News and Portals
 
 - **[80.lv](https://80.lv)** – Daily art breakdowns, tools and industry interviews. `FREE` `WEB`
+- **[Demosnack](https://demosnack.com)** – Playable indie demo directory (43k+ free Steam demos, open playtests and browser slices) with free Steam page and festival tools. `FREE` `WEB`
 - **[Game Developer](https://www.gamedeveloper.com)** – Formerly Gamasutra: postmortems, business and design articles. `FREE` `WEB`
 - **[GamesIndustry.biz](https://www.gamesindustry.biz)** – Industry news, market data and business analysis. `FREE` `WEB`
 - **[IndieDB](https://www.indiedb.com)** – Indie game profiles, devlogs and release tracking. `FREE` `WEB`
