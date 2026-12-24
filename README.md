@@ -468,7 +468,6 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 5.1 Shader Playgrounds and Editors
 
 - **[Bonzomatic](https://github.com/Gargaj/Bonzomatic)** – Live-coding shader tool used at demoscene competitions. `OSS` `FREE`
-- **[glsl-sandbox](http://glslsandbox.com)** – Minimal, classic GLSL playground in the browser. `FREE` `WEB`
 - **[glslViewer](https://github.com/patriciogonzalezvivo/glslViewer)** – Console GLSL viewer for fast shader iteration. `OSS` `FREE`
 - **[Godot Shaders](https://godotshaders.com)** – Community library of copy-paste Godot shaders. `FREE` `WEB`
 - **[ISF](https://isf.video)** – Interactive Shader Format, used by VJ software for live visuals. `OSS` `FREE`
@@ -1470,7 +1469,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Coursera](https://www.coursera.org)** – University-level courses, many auditable for free. `FREEMIUM` `WEB`
 - **[CS50 Introduction to Game Development](https://cs50.harvard.edu/games/)** – Harvard's free course on building games in Lua and Unity. `FREE` `WEB`
 - **[edX](https://www.edx.org)** – Academic computer science and graphics courses. `FREEMIUM` `WEB`
-- **[Freya Holmér](https://www.youtube.com/@Acegikmo)** – The best explanations of game math and shader concepts. `FREE` `WEB`
+- **[Freya Holmér](https://www.youtube.com/@FreyaHolmer)** – The best explanations of game math and shader concepts. `FREE` `WEB`
 - **[GameDev Academy](https://gamedevacademy.org)** – Large tutorial library spanning engines and languages. `FREEMIUM` `WEB`
 - **[GameDev.tv](https://www.gamedev.tv)** – Popular paid courses on Unity, Unreal and Godot. `PAID`
 - **[Game Engine Architecture](https://www.gameenginebook.com)** – Jason Gregory's definitive book on how engines are built. `PAID`
