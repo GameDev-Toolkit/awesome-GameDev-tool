@@ -570,6 +570,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 7.2 Chiptune, Trackers and Retro Sound
 
 - **[BeepBox](https://www.beepbox.co)** – Browser chiptune sketcher with instant sharing links. `OSS` `FREE` `WEB`
+- **[BITBOY by BLOK Audio](https://blokaudio.com/plugins#plugin-bitboy)** – AU and VST3 bitcrusher for adding crunch and tape-style pitch wobble to game music in a DAW. `PAID`
 - **[Bosca Ceoil](https://boscaceoil.net)** – Wonderfully simple loop maker by Terry Cavanagh. `OSS` `FREE`
 - **[DefleMask](https://www.deflemask.com)** – Multi-chip tracker with exports for real retro hardware. `FREEMIUM`
 - **[FamiTracker](http://famitracker.com)** – Classic NES/Famicom music tracker. `FREE`
