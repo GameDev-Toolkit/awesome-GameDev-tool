@@ -1211,6 +1211,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cppcheck](https://cppcheck.sourceforge.io)** – Static analysis for C and C++ with low false-positive rates. `OSS` `FREE`
 - **[Godot Profiler](https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html)** – Script, physics and rendering performance breakdown. `OSS` `FREE`
 - **[Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler.html)** – Deep CPU and threading analysis. `FREEMIUM`
+- **[LeanFPS](https://leanfps.com/)** – Checks frame times and 1% lows across repeated playtests on Windows without an overlay. `OSS` `FREEMIUM`
 - **[Optick](https://github.com/bombomby/optick)** – Lightweight C++ profiling with an in-game overlay. `OSS` `FREE`
 - **[Perfetto](https://perfetto.dev)** – System tracing for Android, Linux and Chrome. `OSS` `FREE`
 - **[PVS-Studio](https://pvs-studio.com)** – Commercial static analyser with strong game-code detection. `FREEMIUM`
