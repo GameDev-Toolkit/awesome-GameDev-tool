@@ -286,6 +286,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cartoon Animator](https://www.reallusion.com/cartoon-animator/)** – Quick 2D character animation with motion libraries. `PAID`
 - **[Creature](https://creature.kestrelmoon.com)** – Animation tool with procedural and mesh-based deformation. `PAID`
 - **[DragonBones](https://dragonbones.github.io)** – Free 2D skeletal animation with an editor and open runtimes. `OSS` `FREE`
+- **[GameShipKit 2D Character Rigging](https://gameshipkit.com/tools/character-rigging/)** – Browser tool that rigs one character image with bones and exports animated sprite sheets. `FREEMIUM` `WEB`
 - **[Live2D Cubism](https://www.live2d.com/en/cubism/)** – Layered 2D character animation used in visual novels and VTuber rigs. `FREEMIUM`
 - **[LoopWeave](https://loopweave.wisedove512.chatgpt.site/)** – Animates scrolling PNG layers at integer pixel speeds and exports looped sprite sheets. `FREE` `WEB`
 - **[Moho](https://moho.lostmarble.com)** – 2D rigging and animation suite with powerful bone and physics tools. `PAID`
@@ -1184,6 +1185,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[BrowserStack](https://www.browserstack.com)** – Cross-browser and device testing for web games. `PAID`
 - **[Firebase Test Lab](https://firebase.google.com/docs/test-lab)** – Run your build on real devices in Google's data centres. `FREEMIUM`
 - **[fivem-fxmanifest-lint](https://github.com/rpScripts/fivem-fxmanifest-lint)** – Dependency-free Python CLI that validates FiveM fxmanifest.lua files as text, for server developers and CI. `OSS` `FREE`
+- **[Game Bug Finder](https://gameshipkit.com/tools/game-bug-finder/)** – Bot that plays a web game build in the browser and reports crashes, freezes, missing files and FPS drops. `FREEMIUM` `WEB`
 - **[GameBench](https://www.gamebench.net)** – Measure FPS, battery and stability on real devices. `FREEMIUM`
 - **[GameDriver](https://gamedriver.io)** – Automated functional testing for Unity and Unreal. `PAID`
 - **[Godot Sync Check](https://github.com/Aktenfein/godot-sync-check)** – Find the first tick and state fields that diverge between Godot multiplayer peers. `OSS`
