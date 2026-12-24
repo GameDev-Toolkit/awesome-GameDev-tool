@@ -656,6 +656,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[SoX](https://sox.sourceforge.net)** – Command-line audio Swiss army knife for batch conversion and effects. `OSS` `FREE`
 - **[Spek](https://www.spek.cc)** – Quick spectrogram viewer to check your audio quality. `OSS` `FREE`
 - **[TwistedWave](https://twistedwave.com)** – Fast Mac/browser editor for bulk audio processing. `FREEMIUM`
+- **[WAV Stem Check](https://github.com/digit500/wav-stem-check)** – Compares WAV loop lengths and restart times across 2–16 stems in a local browser or Node.js. `OSS`
 - **[Wavosaur](https://www.wavosaur.com)** – Tiny free Windows audio editor with VST support. `FREE`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
