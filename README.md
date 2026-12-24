@@ -1040,6 +1040,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Amazon GameLift](https://aws.amazon.com/gamelift/)** – Managed dedicated server fleets with autoscaling and matchmaking. `PAID`
 - **[Edgegap](https://edgegap.com)** – Instant global server orchestration with per-minute billing. `FREEMIUM`
 - **[Hathora](https://hathora.dev)** – Managed container hosting focused on multiplayer games. `FREEMIUM`
+- **[PepeHost](https://pepehost.eu/en/)** – Minecraft server hosting in Germany and Poland on a Pterodactyl panel, handy for testing plugins and mods, with a 7-day free test server. `PAID`
 - **[Pragma](https://www.pragma.gg)** – Backend platform for live-service games. `FREEMIUM`
 - **[Rivet](https://rivet.gg)** – Open-source platform for dedicated game servers at scale. `OSS` `FREE`
 
