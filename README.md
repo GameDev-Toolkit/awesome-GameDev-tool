@@ -758,6 +758,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Kdenlive](https://kdenlive.org)** – Mature open-source video editor for Linux, Windows and macOS. `OSS` `FREE`
 - **[Motion Canvas](https://motioncanvas.io)** – Programmatic animations in TypeScript for technical explainers. `OSS` `FREE`
 - **[OBS Studio](https://obsproject.com)** – Free recording and streaming for devlogs, demos and playtests. `OSS` `FREE`
+- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** – CLI and agent skills for editing captured footage and previewing HTML motion graphics for trailers and devlogs. `OSS` `AI`
 - **[Remotion](https://www.remotion.dev)** – Create video with React; great for automated changelogs and promos. `FREEMIUM`
 - **[Shotcut](https://shotcut.org)** – Free, cross-platform video editor with a huge format list. `OSS` `FREE`
 - **[Spline](https://spline.design)** – Browser-based 3D design and animation for site and UI motion. `FREEMIUM` `WEB`
