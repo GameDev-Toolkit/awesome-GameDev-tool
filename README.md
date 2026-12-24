@@ -987,6 +987,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Pika](https://pika.art)** – Short AI video generation with playful effects. `FREEMIUM` `AI` `WEB`
 - **[Runway](https://runwayml.com)** – Video generation and editing tools for concept and previs. `FREEMIUM` `AI` `WEB`
 - **[SpokesX](https://www.spokesx.com)** – Browser workspace for AI spokesperson and prompt-based trailer or promo videos with brand spaces. `PAID` `AI` `WEB`
+- **[Veselo AI](https://veselo.ai)** – Multimodal AI studio and API for generating game trailers, cutscenes, concept art, voiceovers, and music across 205 models, plus 83 free online media tools. `FREEMIUM` `AI` `WEB`
 - **[Wonder Studio](https://wonderdynamics.com)** – Automatically animate CG characters from live footage. `PAID` `AI` `WEB`
 
 ### 13.6 Procedural Generation
