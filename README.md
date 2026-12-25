@@ -339,6 +339,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ezgif](https://ezgif.com)** – Browser toolkit for GIF, APNG and WebP conversion and trimming. `FREE` `WEB`
 - **[gifsicle](https://www.lcdf.org/gifsicle/)** – Command-line GIF optimiser and manipulator. `OSS` `FREE`
 - **[GraphicsMagick](http://www.graphicsmagick.org)** – Lighter, faster ImageMagick fork favoured for batch jobs. `OSS` `FREE`
+- **[Image Format Converter](https://image-format-converter.com)** – Convert a PNG, JPEG or static WebP to either of the other two in the browser, keeping transparency in PNG and WebP. `FREE` `WEB`
 - **[ImageMagick](https://imagemagick.org)** – The Swiss army knife for batch conversion, resizing and compositing. `OSS` `FREE`
 - **[ImageOptim](https://imageoptim.com)** – One-drop Mac app that runs several lossless optimisers for you. `OSS` `FREE`
 - **[KTX-Software](https://github.com/KhronosGroup/KTX-Software)** – Khronos tools and library for KTX2 texture containers. `OSS` `FREE`
@@ -657,6 +658,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[FFmpeg](https://ffmpeg.org)** – Convert, trim and encode any audio or video format from the CLI. `OSS` `FREE`
 - **[MiConvert WEM Converter](https://miconvert.com/en/wem-to-mp3)** – Converts Wwise .wem game audio to MP3, WAV, OGG or FLAC online with vgmstream. `FREEMIUM` `WEB`
 - **[Ocenaudio](https://www.ocenaudio.com)** – Fast, friendly audio editor with real-time effect previews. `FREE`
+- **[SemitoneDock](https://semitonedock.com)** – Shift a 16-bit 44.1 kHz WAV by whole semitones without changing its length, for quick sound-effect variations. `FREE` `WEB`
 - **[Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser)** – Visualise and analyse audio for timing and frequency issues. `OSS` `FREE`
 - **[SoX](https://sox.sourceforge.net)** – Command-line audio Swiss army knife for batch conversion and effects. `OSS` `FREE`
 - **[Spek](https://www.spek.cc)** – Quick spectrogram viewer to check your audio quality. `OSS` `FREE`
