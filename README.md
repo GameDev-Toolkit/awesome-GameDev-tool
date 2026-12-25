@@ -311,6 +311,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
 - **[SpriteJuice Lab](https://merx-studio.itch.io/spritejuice-lab)** – Combines procedural 2D sprite juice animations with automatic Normal, Specular and AO map generation and live relighting; free browser demo with a one-time paid offline Pro edition. `FREEMIUM` `WEB`
+- **[SpriteSheet.dev](https://spritesheet.dev)** – Browser sprite sheet packer, cutter and GIF converter with JSON and Sparrow XML export, plus a paid AI generator. `FREEMIUM` `WEB` `AI`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** – The reference sprite-atlas tool with exporters for every engine. `PAID`
 - **[VfxSmith Sprite Sheet Tools](https://vfxsmith.com/tools/)** – Six client-side browser utilities for slicing sprite sheets, converting GIFs, testing loop seams, nearest-neighbor resizing and generating emission masks. `FREE` `WEB`
