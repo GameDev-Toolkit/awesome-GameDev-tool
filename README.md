@@ -309,6 +309,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet)** – Trim PNGs, balance icon sizes on a grid and export the atlas with JSON coordinates in the browser. `FREE` `WEB`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
+- **[Sprite Sheet Cutter](https://spritesheetcutter.com/)** – Local browser sprite sheet slicer, irregular AI auto-splitter, fake checkerboard remover, and foot-baseline aligner with Godot, Unity, Phaser, and GIF/WebP export. `FREEMIUM` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
 - **[SpriteJuice Lab](https://merx-studio.itch.io/spritejuice-lab)** – Combines procedural 2D sprite juice animations with automatic Normal, Specular and AO map generation and live relighting; free browser demo with a one-time paid offline Pro edition. `FREEMIUM` `WEB`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
