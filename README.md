@@ -157,6 +157,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[OpenFMV](https://github.com/Sheldon23357/OpenFMV)** – Visual editor for branching interactive films with Windows and HTML5 game export. `OSS`
 - **[Quest](https://textadventures.co.uk/quest)** – Free text-adventure creator with a visual editor and web player. `FREEMIUM` `WEB`
 - **[Ren'Py](https://www.renpy.org)** – The most popular visual-novel engine, with Python scripting under the hood. `OSS` `FREE`
+- **[SillyTavern Online](https://sillytavern.us)** – Browser-hosted AI character roleplay and interactive storytelling platform with worldbooks, multi-opener scenes and Chat Bubbles mode. `FREEMIUM` `WEB`
 - **[Twine](https://twinery.org)** – Open-source tool for branching, hypertext-driven stories; runs in your browser. `OSS` `FREE` `WEB`
 - **[Velorimi](https://velorimi.com)** – Browser-based multi-character AI roleplay and interactive anime story theater with comic strip panels, editable memory, and one-click card import. `FREEMIUM` `WEB`
 - **[Yarn Spinner](https://yarnspinner.dev)** – Dialogue system for Unity (and C#) with a friendly writer-facing syntax. `OSS` `FREE`
