@@ -243,6 +243,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[MotifSmith](https://motifsmith.com/pixel-art-dithering-tool)** – Browser-local pixel art editor, Bayer/Atkinson ditherer and lossless integer/Scale2x sprite upscaler. `FREE` `WEB`
 - **[Piskel](https://www.piskelapp.com)** – Dead-simple browser pixel editor and sprite animator. `OSS` `FREE` `WEB`
 - **[Pixel Composer](https://github.com/Ttanasart-pt/Pixel-Composer)** – Node-based procedural tool for generating and animating pixel art. `OSS` `FREE`
+- **[Pixel Sprig](https://copysprig.com/pixel-divider/)** – Draw a 7×7 stamp and export a transparent PNG or a working MakeCode Arcade brush. `OSS` `WEB`
 - **[PixelArtHive](https://pixelarthive.com/)** – Convert images to pixel art on a controlled grid and scale sprites without blur; processing stays in the browser. `FREE` `WEB`
 - **[Pixelorama](https://github.com/Orama-Interactive/Pixelorama)** – Free, cross-platform pixel editor with animation and infinite canvas. `OSS` `FREE`
 - **[PixelOver](https://pixelover.io)** – Turn 3D renders, videos and high-res art into animated pixel art. `PAID`
