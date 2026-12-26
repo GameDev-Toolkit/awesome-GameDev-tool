@@ -1183,6 +1183,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[AltTester](https://alttester.com)** – Open-source UI test automation for Unity games. `FREEMIUM`
 - **[AWS Device Farm](https://aws.amazon.com/device-farm/)** – Cloud device farm for mobile and web app testing. `PAID`
 - **[BrowserStack](https://www.browserstack.com)** – Cross-browser and device testing for web games. `PAID`
+- **[ControllerTest](https://controllertest.com/tools/)** – Free browser controller diagnostics for buttons, sticks, triggers, vibration, stick drift, circularity, deadzone, mapping and HID viewing; no download or sign-up, readings stay on device, six languages. `FREE` `WEB`
 - **[Firebase Test Lab](https://firebase.google.com/docs/test-lab)** – Run your build on real devices in Google's data centres. `FREEMIUM`
 - **[fivem-fxmanifest-lint](https://github.com/rpScripts/fivem-fxmanifest-lint)** – Dependency-free Python CLI that validates FiveM fxmanifest.lua files as text, for server developers and CI. `OSS` `FREE`
 - **[Game Bug Finder](https://gameshipkit.com/tools/game-bug-finder/)** – Bot that plays a web game build in the browser and reports crashes, freezes, missing files and FPS drops. `FREEMIUM` `WEB`
