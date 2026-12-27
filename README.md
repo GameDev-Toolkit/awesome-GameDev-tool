@@ -1277,6 +1277,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[TeamCity](https://www.jetbrains.com/teamcity/)** – JetBrains' CI with strong build-chain support. `FREEMIUM`
 - **[Unity Build Automation](https://docs.unity.com/en-us/build-automation)** – Cloud builds and CI for every platform Unity supports. `FREEMIUM`
 - **[Unreal Horde](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-in-unreal-engine)** – Epic's open build and test orchestration system. `OSS` `FREE`
+- **[Zipline](https://zipline.fast)** – Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU, billed by the millisecond. `FREEMIUM`
 
 ### 18.3 Build Systems and Package Managers
 
