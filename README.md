@@ -1208,6 +1208,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[TestFlight](https://developer.apple.com/testflight/)** – Apple's beta distribution for iOS and macOS builds. `FREE`
 - **[Unity Test Framework](https://docs.unity3d.com/Packages/com.unity.test-framework@latest)** – Edit-mode and play-mode tests inside Unity. `FREE`
 - **[Unreal Automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)** – Built-in automation and functional test framework. `FREE`
+- **[Windows to Proton Path Converter](https://steamvaults.org/tools/proton-path-converter)** – Converts a Windows save or log path to the matching path in a Proton prefix on Steam Deck or Linux, and back. `FREE` `WEB`
 
 ### 17.2 Graphics and GPU Debuggers
 
