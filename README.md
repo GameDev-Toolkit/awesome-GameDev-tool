@@ -1204,6 +1204,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[GameDriver](https://gamedriver.io)** – Automated functional testing for Unity and Unreal. `PAID`
 - **[Godot Sync Check](https://github.com/Aktenfein/godot-sync-check)** – Find the first tick and state fields that diverge between Godot multiplayer peers. `OSS`
 - **[PadCheck](https://padcheck.io)** – Browser gamepad tester for checking controller buttons, stick drift, deadzones, rumble and polling rate during QA. `FREE` `WEB`
+- **[PicturePack HTML5 ZIP Limit Checker](https://payhip.com/b/F6YGh)** – Checks extracted file count, unpacked size and largest files in HTML5 game ZIPs before upload. `FREE`
 - **[PlaytestCloud](https://www.playtestcloud.com)** – Remote playtesting with real players and session videos. `PAID`
 - **[TestFlight](https://developer.apple.com/testflight/)** – Apple's beta distribution for iOS and macOS builds. `FREE`
 - **[Unity Test Framework](https://docs.unity3d.com/Packages/com.unity.test-framework@latest)** – Edit-mode and play-mode tests inside Unity. `FREE`
