@@ -331,6 +331,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Lospec](https://lospec.com)** – The pixel-art hub: thousands of palettes, tutorials and a palette editor. `FREE` `WEB`
 - **[Paletton](https://paletton.com)** – Classic colour-scheme designer built around colour theory. `FREE` `WEB`
 - **[Picular](https://picular.co)** – Search colours by keyword for quick mood palettes. `FREE` `WEB`
+- **[Pik](https://actnow.dev/pik)** – macOS colour picker that pulls palettes from any screen area, checks WCAG contrast and exports ASE and CLR. `PAID`
 - **[WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)** – Verify text and UI contrast ratios against WCAG. `FREE` `WEB`
 
 ### 3.7 Image Optimisation and Conversion
@@ -647,6 +648,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[Adobe Podcast Enhance](https://podcast.adobe.com/enhance)** – One-click speech cleanup that rescues noisy recordings. `FREEMIUM` `WEB`
 - **[Altered Studio](https://www.altered.ai)** – Voice changing and speech-to-speech for characters. `FREEMIUM` `AI`
+- **[AudioSmith](https://actnow.dev/audiosmith)** – Local macOS studio for text to speech, voice cloning, multi-voice dialogue, transcription and stem separation. `OSS` `FREE` `AI`
 - **[Auphonic](https://auphonic.com)** – Automatic levelling, noise reduction and loudness normalisation. `FREEMIUM`
 - **[Bark](https://github.com/suno-ai/bark)** – Open generative audio model for speech, music and effects. `OSS` `FREE` `AI`
 - **[Coqui TTS](https://github.com/coqui-ai/TTS)** – Open-source text-to-speech and voice-cloning toolkit. `OSS` `FREE` `AI`
@@ -845,6 +847,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Milanote](https://milanote.com)** – Visual boards for mood, references and design notes. `FREEMIUM` `WEB`
 - **[Miro](https://miro.com)** – Infinite whiteboard for design workshops and flow diagrams. `FREEMIUM` `WEB`
 - **[PlantUML](https://plantuml.com)** – Text-to-diagram tool for architecture and state machines. `OSS` `FREE`
+- **[Refto](https://refto.one/)** – macOS library for visual references: collect images, video and web pages, tag them and lay out boards. `PAID`
 - **[tldraw](https://tldraw.com)** – Delightful infinite-canvas drawing for quick sketches. `FREEMIUM` `WEB`
 - **[Trello](https://trello.com)** – Simple kanban boards for small teams and jams. `FREEMIUM` `WEB`
 
