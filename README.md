@@ -702,6 +702,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[CGTrader](https://www.cgtrader.com)** – Marketplace with a solid free section for game-ready models. `FREEMIUM` `WEB`
 - **[Free3D](https://free3d.com)** – Free 3D models across many formats and categories. `FREEMIUM` `WEB`
 - **[Horrd](https://horrd.com/models/)** – Compare CC0 props by dimensions and triangle count before downloading GLB models or Blender sources. `FREE` `WEB`
+- **[JadeRealms](https://3dmodelhub.io)** – Free GLB game assets with browser previews; AI-assisted JadeRealms models use custom commercial-use terms. `FREE` `WEB` `AI`
 - **[Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets)** – Reference models for testing renderers and importers. `OSS` `FREE`
 - **[Poly Haven](https://polyhaven.com)** – CC0 HDRIs, textures and models of outstanding quality. `FREE` `WEB`
 - **[Poly Pizza](https://poly.pizza)** – Search thousands of free low-poly models with direct engine exports. `FREE` `WEB`
