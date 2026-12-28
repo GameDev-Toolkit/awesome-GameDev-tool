@@ -1168,6 +1168,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Arcade Jetty](https://arcade-jetty.netlify.app/)** – Helps browser game developers compare publisher rules and export a pitch sheet. `FREE` `WEB`
 - **[Canva](https://www.canva.com)** – Fast capsule art variants, banners and social posts. `FREEMIUM` `WEB`
 - **[Day of the Devs](https://www.dayofthedevs.com)** – Curated showcase with global visibility. `FREE` `WEB`
+- **[GameDataly](https://gamedataly.com)** – Quantitative Steam indie market database (66k+ titles) for comparing tag-pair survival rates, Boxleiter revenue benchmarks, 12-language review gaps, and art × gameplay matrices without login. `FREE` `WEB`
 - **[How To Market A Game](https://howtomarketagame.com)** – Chris Zukowski's blog; the single best free resource on Steam marketing. `FREE` `WEB`
 - **[IGF](https://igf.com)** – Independent Games Festival — the most prestigious indie award entry. `PAID` `WEB`
 - **[Indie MEGABOOTH](https://indiemegabooth.com)** – Collective booth presence at major conventions. `PAID` `WEB`
