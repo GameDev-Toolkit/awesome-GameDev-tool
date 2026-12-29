@@ -433,6 +433,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Auto-Rig Pro](https://blendermarket.com/products/auto-rig-pro)** – Popular Blender add-on for fast, game-ready rigs. `PAID`
 - **[Cascadeur](https://cascadeur.com)** – AI-assisted keyframe animation with physically plausible poses. `FREEMIUM`
 - **[Character Creator](https://www.reallusion.com/character-creator/)** – Full character creation pipeline with rigging and blendshapes. `PAID`
+- **[Cosindra RigMaster](https://cosindra.ai/rigmaster)** – Rigs humanoid characters to the UE5 Manny skeleton in the browser, with Unity, Godot and Blender files. `FREEMIUM` `WEB`
 - **[Daz Studio](https://www.daz3d.com)** – Free character posing and rendering studio with a paid asset store. `FREEMIUM`
 - **[DeepMotion](https://www.deepmotion.com)** – AI motion capture and body tracking from video. `FREEMIUM`
 - **[Humagen](https://papanov.dev/humagen/)** – Procedural generator of clothed, rigged humanoid characters for Unity 6, in the editor or at runtime. `OSS`
