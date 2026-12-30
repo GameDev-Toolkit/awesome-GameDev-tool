@@ -296,6 +296,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Pencil2D](https://www.pencil2d.org)** – Simple hand-drawn animation for frame-by-frame work. `OSS` `FREE`
 - **[PerchPins](https://perchpins.mythic-emu-4290.chatgpt.site/en)** – Adds pose-specific attachment points to Godot 4's AnimatedSprite2D so props follow flips and frame reordering. `FREEMIUM`
 - **[Rive](https://rive.app)** – Interactive, state-machine-driven vector animation for games and apps. `FREEMIUM` `WEB`
+- **[Slashsmith](https://kosonm.itch.io/slashsmith)** – Turns one still weapon sprite into animated sprite sheets with slashes and stabs in up to 8 directions. `FREEMIUM` `WEB`
 - **[Spine](https://esotericsoftware.com)** – The standard 2D skeletal animation tool, with runtimes for every engine. `PAID`
 - **[Spriter](https://brashmonkey.com)** – Affordable cutout animation tool with a gentle learning curve. `PAID`
 - **[SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/)** – 2D animation tool with bones, meshes, particles and runtimes for many engines. `FREEMIUM`
