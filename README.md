@@ -1390,6 +1390,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Planck.js](https://piqnt.com/planck.js/)** – JavaScript port of Box2D for browser games. `OSS` `FREE` `WEB`
 - **[Rapier](https://rapier.rs)** – Fast Rust physics engine with JS and Python bindings. `OSS` `FREE`
 - **[Recast Navigation](https://github.com/recastnavigation/recastnavigation)** – The industry-standard navmesh generation and pathfinding. `OSS` `FREE`
+- **[Vloodx](https://github.com/EnzoVezzaro/vloodx)** – Pre-alpha voxel physics engine written in Blood, with a C SDK, CLI and local MCP server. `OSS`
 
 ### 20.2 Math Libraries
 
