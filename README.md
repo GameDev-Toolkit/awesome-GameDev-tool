@@ -1292,6 +1292,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 18.4 Packaging and Store Delivery
 
+- **[AssetTrail](https://xming5432-collab.github.io/assettrail/)** – Checks web game ZIPs and folders for missing glTF buffers, misnamed textures and broken asset paths. `OSS` `WEB`
 - **[butler](https://itchio.itch.io/butler)** – Command-line uploader for itch.io with delta patching. `OSS` `FREE`
 - **[Demosnack Browser Build Check](https://demosnack.com/browser-build-check)** – Client-side ZIP inspector for Unity WebGL and Godot 4 HTML5 builds that flags Brotli and COOP/COEP issues before upload. `FREE` `WEB`
 - **[electron-builder](https://www.electron.build)** – Package Electron games and tools for every desktop OS. `OSS` `FREE`
