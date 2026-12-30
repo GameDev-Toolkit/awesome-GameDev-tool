@@ -250,6 +250,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[PixelOver](https://pixelover.io)** – Turn 3D renders, videos and high-res art into animated pixel art. `PAID`
 - **[Pro Motion NG](https://www.cosmigo.com/)** – Deep pixel-art tool with advanced dithering, shading and tile tools. `PAID`
 - **[Pyxel Edit](https://pyxeledit.com)** – Pixel editor with excellent tile and animation workflows. `PAID`
+- **[SimplePixelArt](https://simplepixelart.com)** – Editor with layers, animation frames and autotiles; exports PNG, GIF, sprite sheets and Godot TileSets. `FREEMIUM` `WEB`
 - **[Sprite Fusion](https://www.spritefusion.com)** – Free browser tilemap and sprite-sheet editor with a Tiled exporter. `FREEMIUM` `WEB`
 - **[Tilesetter](https://www.tilesetter.org)** – Generate complete tilesets and autotiles from a few hand-drawn pieces. `PAID`
 - **[Spritemo](https://spritemo.com/)** – AI pixel art and animated 2D game sprite sheet generator with consistent multi-frame character exports for indie game engines. `FREEMIUM` `WEB`
