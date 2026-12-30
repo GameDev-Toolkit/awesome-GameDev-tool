@@ -310,6 +310,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
 - **[LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet)** – Trim PNGs, balance icon sizes on a grid and export the atlas with JSON coordinates in the browser. `FREE` `WEB`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
+- **[Spinsheet](https://davtianosarus.itch.io/spinsheet)** – Turns animated 3D models into multi-direction pixel art sprite sheets. `FREEMIUM` `WEB`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
 - **[Sprite Sheet Cutter](https://spritesheetcutter.com/)** – Local browser sprite sheet slicer, irregular AI auto-splitter, fake checkerboard remover, and foot-baseline aligner with Godot, Unity, Phaser, and GIF/WebP export. `FREEMIUM` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
@@ -384,6 +385,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Autodesk Maya](https://www.autodesk.com/products/maya/)** – Animation and rigging powerhouse in AAA pipelines. `PAID`
 - **[Blender](https://www.blender.org)** – The complete free 3D suite: modeling, sculpting, animation, VFX, video editing. `OSS` `FREE`
 - **[Cinema 4D](https://www.maxon.net/en/cinema-4d)** – Motion-graphics favourite with a gentle modelling workflow. `PAID`
+- **[Crunchmesh](https://davtianosarus.itch.io/crunchmesh)** – Turns 3D models into PS1-style low poly with small limited-palette textures. `FREEMIUM` `WEB`
 - **[Dust3D](https://dust3d.org)** – Open-source tool for quickly rigging and texturing simple 3D models. `OSS` `FREE`
 - **[Houdini](https://www.sidefx.com)** – Procedural modelling, simulation and VFX; also has a free Apprentice version. `FREEMIUM`
 - **[MeshSprout](https://meshsprout.com/)** – Browser-based AI 3D game asset studio turning concept art into rigged characters, props, and Unity-ready packages. `FREEMIUM` `WEB`
@@ -515,6 +517,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Border Kit for Tiled](https://frenkitchio.itch.io/border-kit-for-tiled)** – Python CLI to extrude PNG tilesets and update external TSX files while preserving tile IDs and metadata. `PAID`
 - **[Cozy Iso Kit tools](https://cansll.github.io/cozy-iso-kit/tools/)** – Grid converter, sprite anchor finder and draw order checker for 2:1 isometric games. `OSS` `FREE` `WEB`
 - **[Dungeon Scrawl](https://www.dungeonscrawl.com)** – Fast browser tool for drawing dungeon maps and exporting images. `FREE` `WEB`
+- **[Fortyseven](https://davtianosarus.itch.io/fortyseven)** – Builds a 47-tile autotile set from one ground texture, with a live test map. `FREEMIUM` `WEB`
 - **[LDtk](https://ldtk.io)** – Modern, friendly level editor with auto-layers, entities and a JSON format. `OSS` `FREE`
 - **[OGMO Editor 3](https://ogmo-editor-3.github.io)** – Lightweight, highly customisable level editor with custom entity exports. `OSS` `FREE`
 - **[PixelCoreFX](https://pixelcorefx.com)** – Browser-based 2D pixel level composer with layered parallax and real-time deferred WebGL2 normal-map lighting for Godot 4, Unity URP 2D, and Tiled. `FREE` `WEB`
