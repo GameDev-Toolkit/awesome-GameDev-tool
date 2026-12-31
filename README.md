@@ -666,6 +666,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[FFmpeg](https://ffmpeg.org)** – Convert, trim and encode any audio or video format from the CLI. `OSS` `FREE`
 - **[MiConvert WEM Converter](https://miconvert.com/en/wem-to-mp3)** – Converts Wwise .wem game audio to MP3, WAV, OGG or FLAC online with vgmstream. `FREEMIUM` `WEB`
 - **[Ocenaudio](https://www.ocenaudio.com)** – Fast, friendly audio editor with real-time effect previews. `FREE`
+- **[OGCruncher](https://sivochka.com/OGCruncher/)** – Bit-crushes game sound effects in the browser and batch-exports them to OGG, WAV or MP3. `FREE` `WEB`
 - **[SemitoneDock](https://semitonedock.com)** – Shift a 16-bit 44.1 kHz WAV by whole semitones without changing its length, for quick sound-effect variations. `FREE` `WEB`
 - **[Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser)** – Visualise and analyse audio for timing and frequency issues. `OSS` `FREE`
 - **[SoX](https://sox.sourceforge.net)** – Command-line audio Swiss army knife for batch conversion and effects. `OSS` `FREE`
