@@ -309,6 +309,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
 - **[LibGDX TexturePacker](https://libgdx.com/wiki/tools/texture-packer)** – Built-in atlas packer with nine-patch and whitespace stripping. `OSS` `FREE`
 - **[LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet)** – Trim PNGs, balance icon sizes on a grid and export the atlas with JSON coordinates in the browser. `FREE` `WEB`
+- **[Pack My Sprites](https://packmysprites.com/)** – Maps PNG sprite sheets to Godot 4 SpriteFrames (.tres) in the browser, with free export for one character. `FREEMIUM` `WEB`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
 - **[Sprite Sheet Cutter](https://spritesheetcutter.com/)** – Local browser sprite sheet slicer, irregular AI auto-splitter, fake checkerboard remover, and foot-baseline aligner with Godot, Unity, Phaser, and GIF/WebP export. `FREEMIUM` `WEB`
