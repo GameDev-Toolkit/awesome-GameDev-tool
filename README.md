@@ -304,6 +304,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 ### 3.5 Sprite Sheets and Texture Atlases
 
+- **[Celpix](https://celpix.app/tools/spritesheet-to-gif/)** – Browser-local sprite sheet to GIF converter, slicer, packer, animator and Sparrow XML tool with zero uploads. `FREE` `WEB`
 - **[FrameSprite](https://www.framesprite.com/)** – Browser sprite sheet slicer, packer, tilemap builder, and AI 2D sprite sheet generator. `FREEMIUM` `WEB` `AI`
 - **[Image Splitter Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/)** – Browser tool that cuts a regular sprite sheet into transparent PNG frames by tile size, offset and spacing. `FREE` `WEB`
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** – Browser tool for packing and slicing sprite sheets. `FREE` `WEB`
