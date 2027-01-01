@@ -16,3 +16,4 @@
 # --- verified exceptions -----------------------------------------------------
 
 https://godotshaders.com*   # site is alive (verified 2026-10), but its WAF answers automated clients with a non-standard 454
+https://payhip.com/b/F6YGh   # automated clients return HTTP 403; product page verified in browser 2026-12-27
