@@ -215,6 +215,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[pygame-ce](https://pyga.me)** – Community edition of Pygame with performance fixes and active maintenance. `OSS` `FREE`
 - **[Pygame](https://github.com/pygame/pygame)** – The classic Python game library and a rite of passage for new programmers. `OSS` `FREE`
 - **[pyglet](https://pyglet.org)** – Pure-Python windowing and multimedia library with no external dependencies. `OSS` `FREE`
+- **[robux-tax-and-devex-math](https://www.npmjs.com/package/robux-tax-and-devex-math)** – Zero-dependency MIT TypeScript/Python library & interactive [2027 Robux Tax & DevEx Calculator](https://bloxpayout.com/tools/robux-calculator) using exact integer math. `OSS` `FREE`
 
 ### 2.5 Java, Go, Dart and friends
 
