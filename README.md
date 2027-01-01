@@ -236,6 +236,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[Arcade Image Converter](https://arcadeimageconverter.org/pixel-art-tools)** – Free browser tools for pixel art scaling, sprite sheet splitting and packing, palette extraction, and MakeCode Arcade sprite export. `FREE` `WEB`
 - **[Aseprite](https://www.aseprite.org)** – The industry favourite: layers, onion skin, tags, tilesets and a powerful CLI. `PAID` `OSS`
+- **[GetStepSnap Image to Pixel Art](https://getstepsnap.com/image-to-pixel-art)** – Browser-local photo pixelation with grid and palette controls, PNG sprite and SVG export; optional paid AI redraw. `FREEMIUM` `WEB` `AI`
 - **[GrafX2](https://gitlab.com/GrafX2/grafx2)** – Free pixel-painting program inspired by Deluxe Paint. `OSS` `FREE`
 - **[GraphicsGale](https://graphicsgale.com/us/)** – Long-standing pixel and animation editor, now freeware. `FREE`
 - **[Gridwright](https://gridwright.dev/)** – 41 browser tools for tilesets, autotiles, sprite sheets, palettes, maps and bitmap fonts, plus 148 asset packs. `PAID` `WEB`
