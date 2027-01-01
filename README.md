@@ -1143,6 +1143,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[Amazon Appstore](https://developer.amazon.com/apps-and-games)** – Android distribution for Fire devices and Amazon tablets. `FREE`
 - **[App Store](https://www.apple.com/app-store/)** – iOS, iPadOS and macOS distribution via App Store Connect. `FREE`
+- **[ArcadeSlip](https://arcadeslip.mickey.games/)** – Share a single-file HTML game and its source publicly for 30 days with a play link, QR code and browser screenshot. `FREE` `WEB`
 - **[Armor Games](https://armorgames.com)** – Long-running web game portal with sponsorship deals. `FREE`
 - **[CrazyGames](https://developer.crazygames.com)** – Web game portal with SDKs and developer dashboard. `FREEMIUM`
 - **[Epic Games Store](https://store.epicgames.com)** – Storefront with regular exclusivity and freebie programmes. `FREE`
