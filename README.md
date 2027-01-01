@@ -462,6 +462,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[obj2gltf](https://github.com/CesiumGS/obj2gltf)** – Convert OBJ models to glTF/GLB from the command line. `OSS` `FREE`
 - **[Online 3D Viewer](https://3dviewer.net)** – Preview STL, OBJ, glTF and more without installing anything. `OSS` `FREE` `WEB`
 - **[OpenUSD](https://openusd.org)** – Open Universal Scene Description for interchange between DCC tools. `OSS` `FREE`
+- **[Quady3D LOD Generator](https://quady3d.com/tools/lod-generator)** – Compare detail levels for a static game prop in the browser and export the GLBs as a ZIP. `FREE` `WEB`
 - **[three.js editor](https://threejs.org/editor/)** – Browser-based 3D scene editor with glTF export. `OSS` `FREE` `WEB`
 
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
