@@ -574,6 +574,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[LilyPond](https://lilypond.org)** – Text-based music engraving for clean, publication-quality scores. `OSS` `FREE`
 - **[LMMS](https://lmms.io)** – Free, beginner-friendly DAW with built-in synths and samples. `OSS` `FREE`
 - **[Logic Pro](https://www.apple.com/logic-pro/)** – Apple's complete composition and mixing environment. `PAID`
+- **[Maestro](https://github.com/will21133/maestro)** – Performs JSON scores written by an AI assistant with sampled instruments; exports stems, MIDI and MusicXML. `OSS` `FREE`
 - **[MuseScore](https://musescore.org)** – Free notation software for composing and printing scores. `OSS` `FREE`
 - **[Pure Data](https://puredata.info)** – Visual programming for audio processing and synthesis. `OSS` `FREE`
 - **[Reaper](https://www.reaper.fm)** – Lightweight, scriptable DAW with an unlimited-time evaluation license. `PAID`
