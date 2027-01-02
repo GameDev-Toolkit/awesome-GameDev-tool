@@ -114,6 +114,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Roblox Studio](https://create.roblox.com)** – Build and publish multiplayer 3D experiences to the Roblox platform in Lua. `FREE`
 - **[RPG Maker](https://www.rpgmakerweb.com)** – Long-running series for 2D role-playing games with a huge plugin scene. `PAID`
 - **[Solar2D](https://solar2d.com)** – Lua-based 2D engine (formerly Corona SDK) with instant device previews. `OSS` `FREE`
+- **[Space3d](https://github.com/SpaceCorps/Space3d)** – Rust 3D engine with a scene editor and headless gameplay tests for desktop, mobile and web games. `OSS`
 - **[Stride](https://www.stride3d.net)** – Open-source C# engine with a modern renderer, formerly Xenko. `OSS` `FREE`
 - **[Torque3D](https://torque3d.org)** – Long-lived open-source 3D engine with a small but loyal community. `OSS` `FREE`
 - **[Unity](https://unity.com)** – The most widely used engine for indie and mobile; huge asset ecosystem and C# scripting. `FREEMIUM`
