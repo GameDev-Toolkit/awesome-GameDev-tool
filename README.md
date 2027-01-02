@@ -825,6 +825,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Bitsy](https://bitsy.org)** – Tiny editor for tiny games about exploring small worlds. `OSS` `FREE` `WEB`
 - **[Decker](https://github.com/JohnEarnest/Decker)** – HyperCard-inspired tool for playful, tactile interactive projects. `OSS` `FREE`
 - **[Downpour](https://downpour.games)** – Make small games on your phone, share them as links. `FREEMIUM` `WEB`
+- **[DSH Explore](https://dshapp.ai/templates)** – Browser game prompts with playtests for steering, collision warnings and restarting a prototype. `FREE` `WEB`
 - **[Flickgame](https://www.flickgame.org)** – Five-minute games made only of coloured flickering screens. `FREE` `WEB`
 - **[Google Sheets](https://sheets.google.com)** – Still the fastest tool for balance tables and economy prototyping. `FREE` `WEB`
 - **[LibreOffice Calc](https://www.libreoffice.org)** – Free offline spreadsheet for tuning curves and numbers. `OSS` `FREE`
