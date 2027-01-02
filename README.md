@@ -1204,6 +1204,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[GameBench](https://www.gamebench.net)** – Measure FPS, battery and stability on real devices. `FREEMIUM`
 - **[GameDriver](https://gamedriver.io)** – Automated functional testing for Unity and Unreal. `PAID`
 - **[Godot Sync Check](https://github.com/Aktenfein/godot-sync-check)** – Find the first tick and state fields that diverge between Godot multiplayer peers. `OSS`
+- **[Key & Click Keyboard Tester](https://keyandclick.com/en/)** – Check which simultaneous key presses reach the browser when testing game controls. `FREE` `WEB`
 - **[PadCheck](https://padcheck.io)** – Browser gamepad tester for checking controller buttons, stick drift, deadzones, rumble and polling rate during QA. `FREE` `WEB`
 - **[PlaytestCloud](https://www.playtestcloud.com)** – Remote playtesting with real players and session videos. `PAID`
 - **[TestFlight](https://developer.apple.com/testflight/)** – Apple's beta distribution for iOS and macOS builds. `FREE`
